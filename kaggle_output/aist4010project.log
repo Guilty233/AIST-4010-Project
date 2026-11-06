@@ -1,0 +1,109 @@
+[{"stream_name":"stderr","time":7.025653585,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.025708473,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.025715997,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.025720276,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.603288708,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.603335706,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.603341159,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.603344691,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":36.135170655,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":36.327965759,"data":"\n"}
+,{"stream_name":"stdout","time":36.328003875,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":36.328009475,"data":"Loading clinc150\n"}
+,{"stream_name":"stdout","time":36.328015629,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":36.328019877,"data":"Downloading clinc150_828f8093.json ...\n"}
+,{"stream_name":"stderr","time":36.621947851,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.621981886,"data":"\n"}
+,{"stream_name":"stderr","time":36.621986757,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":37.393625487,"data":"CLINC150: train=15,000, val=3,000, test=4,500, intents=150\n"}
+,{"stream_name":"stdout","time":37.393664527,"data":"\n"}
+,{"stream_name":"stdout","time":37.393671173,"data":"--- CLINC150 / frozen ---\n"}
+,{"stream_name":"stdout","time":66.361048936,"data":"epoch=1 train_loss=3.8166 val_loss=2.6533 val_accuracy=0.8723\n"}
+,{"stream_name":"stdout","time":66.904542384,"data":"epoch=5 train_loss=0.4430 val_loss=0.4989 val_accuracy=0.9407\n"}
+,{"stream_name":"stdout","time":67.582180813,"data":"epoch=10 train_loss=0.1938 val_loss=0.3041 val_accuracy=0.9513\n"}
+,{"stream_name":"stdout","time":68.262946389,"data":"epoch=15 train_loss=0.1217 val_loss=0.2492 val_accuracy=0.9540\n"}
+,{"stream_name":"stdout","time":68.946962204,"data":"epoch=20 train_loss=0.0862 val_loss=0.2228 val_accuracy=0.9567\n"}
+,{"stream_name":"stdout","time":69.898710507,"data":"epoch=25 train_loss=0.0649 val_loss=0.2084 val_accuracy=0.9577\n"}
+,{"stream_name":"stdout","time":70.603279976,"data":"epoch=30 train_loss=0.0508 val_loss=0.1995 val_accuracy=0.9583\n"}
+,{"stream_name":"stdout","time":118.409969719,"data":"\n"}
+,{"stream_name":"stdout","time":118.410024339,"data":"--- CLINC150 / finetuned ---\n"}
+,{"stream_name":"stdout","time":131.526074853,"data":"epoch=1 train_loss=3.6252 val_loss=1.1781 val_accuracy=0.8497\n"}
+,{"stream_name":"stdout","time":141.970845467,"data":"epoch=2 train_loss=0.6984 val_loss=0.3340 val_accuracy=0.9323\n"}
+,{"stream_name":"stdout","time":152.371312205,"data":"epoch=3 train_loss=0.2604 val_loss=0.2252 val_accuracy=0.9510\n"}
+,{"stream_name":"stdout","time":162.90758698,"data":"epoch=4 train_loss=0.1564 val_loss=0.1869 val_accuracy=0.9563\n"}
+,{"stream_name":"stdout","time":173.509019062,"data":"epoch=5 train_loss=0.1125 val_loss=0.1743 val_accuracy=0.9610\n"}
+,{"stream_name":"stdout","time":184.266330914,"data":"epoch=6 train_loss=0.0968 val_loss=0.1694 val_accuracy=0.9597\n"}
+,{"stream_name":"stdout","time":232.773591123,"data":"\n"}
+,{"stream_name":"stdout","time":232.773654684,"data":"--- CLINC150 / finetuned_autoencoder ---\n"}
+,{"stream_name":"stdout","time":246.729484401,"data":"epoch=1 train_loss=3.2831 val_loss=1.0760 val_accuracy=0.8607\n"}
+,{"stream_name":"stdout","time":258.013137909,"data":"epoch=2 train_loss=0.6443 val_loss=0.3180 val_accuracy=0.9407\n"}
+,{"stream_name":"stdout","time":269.166611084,"data":"epoch=3 train_loss=0.2489 val_loss=0.2192 val_accuracy=0.9497\n"}
+,{"stream_name":"stdout","time":280.290797129,"data":"epoch=4 train_loss=0.1573 val_loss=0.1879 val_accuracy=0.9597\n"}
+,{"stream_name":"stdout","time":291.350722579,"data":"epoch=5 train_loss=0.1199 val_loss=0.1762 val_accuracy=0.9613\n"}
+,{"stream_name":"stdout","time":302.509303122,"data":"epoch=6 train_loss=0.1020 val_loss=0.1713 val_accuracy=0.9610\n"}
+,{"stream_name":"stdout","time":350.985086521,"data":"\n"}
+,{"stream_name":"stdout","time":350.985154377,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":350.985163179,"data":"Loading banking77_oos\n"}
+,{"stream_name":"stdout","time":350.985168839,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":350.985174225,"data":"Downloading banking77_oos_fa955331.zip ...\n"}
+,{"stream_name":"stdout","time":351.490806347,"data":"Extracting BANKING77-OOS ...\n"}
+,{"stream_name":"stdout","time":351.59039526,"data":"BANKING77-OOS: train=5,905, val=1,506, test=2,000, intents=50\n"}
+,{"stream_name":"stdout","time":351.590592079,"data":"\n"}
+,{"stream_name":"stdout","time":351.590604987,"data":"--- BANKING77-OOS / frozen ---\n"}
+,{"stream_name":"stdout","time":374.38629507,"data":"epoch=1 train_loss=3.5135 val_loss=3.0039 val_accuracy=0.6992\n"}
+,{"stream_name":"stdout","time":374.608411553,"data":"epoch=5 train_loss=1.4244 val_loss=1.2532 val_accuracy=0.8287\n"}
+,{"stream_name":"stdout","time":374.888019489,"data":"epoch=10 train_loss=0.9290 val_loss=0.8456 val_accuracy=0.8552\n"}
+,{"stream_name":"stdout","time":375.165366304,"data":"epoch=15 train_loss=0.7527 val_loss=0.7054 val_accuracy=0.8699\n"}
+,{"stream_name":"stdout","time":375.448578418,"data":"epoch=20 train_loss=0.6478 val_loss=0.6314 val_accuracy=0.8752\n"}
+,{"stream_name":"stdout","time":375.727097291,"data":"epoch=25 train_loss=0.5748 val_loss=0.5848 val_accuracy=0.8785\n"}
+,{"stream_name":"stdout","time":376.010312737,"data":"epoch=30 train_loss=0.5208 val_loss=0.5532 val_accuracy=0.8805\n"}
+,{"stream_name":"stdout","time":431.029232823,"data":"\n"}
+,{"stream_name":"stdout","time":431.029283881,"data":"--- BANKING77-OOS / finetuned ---\n"}
+,{"stream_name":"stdout","time":436.558136099,"data":"epoch=1 train_loss=3.3396 val_loss=1.9184 val_accuracy=0.7205\n"}
+,{"stream_name":"stdout","time":440.797482385,"data":"epoch=2 train_loss=1.5226 val_loss=0.8712 val_accuracy=0.8327\n"}
+,{"stream_name":"stdout","time":445.007446827,"data":"epoch=3 train_loss=0.9351 val_loss=0.6493 val_accuracy=0.8586\n"}
+,{"stream_name":"stdout","time":449.190185037,"data":"epoch=4 train_loss=0.7485 val_loss=0.5723 val_accuracy=0.8758\n"}
+,{"stream_name":"stdout","time":453.396033019,"data":"epoch=5 train_loss=0.6626 val_loss=0.5394 val_accuracy=0.8785\n"}
+,{"stream_name":"stdout","time":457.685771412,"data":"epoch=6 train_loss=0.6170 val_loss=0.5299 val_accuracy=0.8811\n"}
+,{"stream_name":"stdout","time":512.787169296,"data":"\n"}
+,{"stream_name":"stdout","time":512.787211285,"data":"--- BANKING77-OOS / finetuned_autoencoder ---\n"}
+,{"stream_name":"stdout","time":518.455135837,"data":"epoch=1 train_loss=3.0233 val_loss=1.7567 val_accuracy=0.7218\n"}
+,{"stream_name":"stdout","time":522.875980061,"data":"epoch=2 train_loss=1.3742 val_loss=0.7947 val_accuracy=0.8313\n"}
+,{"stream_name":"stdout","time":527.216020604,"data":"epoch=3 train_loss=0.8513 val_loss=0.5975 val_accuracy=0.8606\n"}
+,{"stream_name":"stdout","time":531.612008331,"data":"epoch=4 train_loss=0.6796 val_loss=0.5257 val_accuracy=0.8725\n"}
+,{"stream_name":"stdout","time":535.985729239,"data":"epoch=5 train_loss=0.6034 val_loss=0.4955 val_accuracy=0.8765\n"}
+,{"stream_name":"stdout","time":540.472322387,"data":"epoch=6 train_loss=0.5595 val_loss=0.4870 val_accuracy=0.8772\n"}
+,{"stream_name":"stdout","time":596.221102993,"data":"\n"}
+,{"stream_name":"stdout","time":596.221150109,"data":"Final comparison table\n"}
+,{"stream_name":"stdout","time":596.221156315,"data":"      dataset                method      rejection_rule  supported_test_accuracy  supported_test_acceptance  far_general_oos  far_related_id_oos  far_unrelated_ood_oos\n"}
+,{"stream_name":"stdout","time":596.221161754,"data":"     CLINC150                frozen          confidence                   0.9527                     0.9562            0.258                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.221166681,"data":"     CLINC150                frozen centroid_similarity                   0.9527                     0.9553            0.189                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.221172367,"data":"     CLINC150             finetuned          confidence                   0.9524                     0.9498            0.203                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.221177855,"data":"     CLINC150             finetuned centroid_similarity                   0.9524                     0.9489            0.115                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.221183441,"data":"     CLINC150 finetuned_autoencoder          confidence                   0.9527                     0.9491            0.207                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.221188897,"data":"     CLINC150 finetuned_autoencoder centroid_similarity                   0.9527                     0.9464            0.106                 NaN                    NaN\n"}
+,{"stream_name":"stdout","time":596.22119471,"data":"BANKING77-OOS                frozen          confidence                   0.8565                     0.9445              NaN              0.7167                  0.244\n"}
+,{"stream_name":"stdout","time":596.221199985,"data":"BANKING77-OOS                frozen centroid_similarity                   0.8565                     0.9445              NaN              0.5991                  0.013\n"}
+,{"stream_name":"stdout","time":596.221205118,"data":"BANKING77-OOS             finetuned          confidence                   0.8510                     0.9485              NaN              0.5370                  0.098\n"}
+,{"stream_name":"stdout","time":596.221209312,"data":"BANKING77-OOS             finetuned centroid_similarity                   0.8510                     0.9460              NaN              0.4333                  0.025\n"}
+,{"stream_name":"stdout","time":596.22121413,"data":"BANKING77-OOS finetuned_autoencoder          confidence                   0.8505                     0.9515              NaN              0.5472                  0.095\n"}
+,{"stream_name":"stdout","time":596.221249682,"data":"BANKING77-OOS finetuned_autoencoder centroid_similarity                   0.8505                     0.9465              NaN              0.4213                  0.023\n"}
+,{"stream_name":"stdout","time":596.221256379,"data":"\n"}
+,{"stream_name":"stdout","time":596.221259533,"data":"Saved outputs to: /kaggle/working/oos_results\n"}
+,{"stream_name":"stdout","time":596.221263113,"data":" - comparison_table.csv\n"}
+,{"stream_name":"stdout","time":596.221266261,"data":" - selected_error_examples.csv\n"}
+,{"stream_name":"stdout","time":596.221269582,"data":" - selected_thresholds.json\n"}
+,{"stream_name":"stdout","time":596.221273438,"data":" - training_history.csv\n"}
+,{"stream_name":"stdout","time":596.22150652,"data":" - experiment_config.json\n"}
+,{"stream_name":"stdout","time":596.221812113,"data":" - false_acceptance_rates.png\n"}
+,{"stream_name":"stderr","time":601.466388475,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":601.466442408,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":601.619436257,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":601.619472117,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":602.422264942,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":602.616269301,"data":"[NbConvertApp] Writing 940770 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":605.23838105,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":605.990808181,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":605.990872249,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":605.991374433,"data":"[NbConvertApp] Writing 1072074 bytes to __results__.html\n"}
+]

@@ -1,0 +1,26 @@
+{
+  "clinc150__frozen": {
+    "confidence": 0.49403613805770874,
+    "centroid_similarity": 0.45390161871910095
+  },
+  "clinc150__finetuned": {
+    "confidence": 0.6352413296699524,
+    "centroid_similarity": 0.6935767531394958
+  },
+  "clinc150__finetuned_autoencoder": {
+    "confidence": 0.6316046714782715,
+    "centroid_similarity": 0.702476978302002
+  },
+  "banking77_oos__frozen": {
+    "confidence": 0.28889548778533936,
+    "centroid_similarity": 0.5748990774154663
+  },
+  "banking77_oos__finetuned": {
+    "confidence": 0.358938604593277,
+    "centroid_similarity": 0.5981424450874329
+  },
+  "banking77_oos__finetuned_autoencoder": {
+    "confidence": 0.35317689180374146,
+    "centroid_similarity": 0.6116281151771545
+  }
+}
