@@ -1,0 +1,81 @@
+dataset,method,rejection_rule,oos_type,rank,text,score,threshold,classifier_prediction,nearest_centroid
+BANKING77-OOS,finetuned,confidence,related_id_oos,1,there's a direct debit i wish to dispute,0.9908761382102966,0.37133464217185974,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+BANKING77-OOS,finetuned,confidence,related_id_oos,2,i made a payment that got charged twice instead of once.,0.9888490438461304,0.37133464217185974,transaction_charged_twice,transaction_charged_twice
+BANKING77-OOS,finetuned,confidence,related_id_oos,3,how do i top up with apple pay?,0.9820097088813782,0.37133464217185974,apple_pay_or_google_pay,apple_pay_or_google_pay
+BANKING77-OOS,finetuned,confidence,related_id_oos,4,i got charged and extra fee when i transferred money so why was i charged?,0.9801571369171143,0.37133464217185974,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned,confidence,related_id_oos,5,"google pay and top up, i want it, can i get it?",0.9798611402511597,0.37133464217185974,apple_pay_or_google_pay,apple_pay_or_google_pay
+BANKING77-OOS,finetuned,confidence,related_id_oos,6,can you explain the transfer fee to me?,0.9793848991394043,0.37133464217185974,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned,confidence,related_id_oos,7,what are my remedies if i think i was charged twice for the same expense?,0.9733570218086243,0.37133464217185974,transaction_charged_twice,transaction_charged_twice
+BANKING77-OOS,finetuned,confidence,related_id_oos,8,please help me!  i need to cancel a transaction.,0.9712259769439697,0.37133464217185974,cancel_transfer,cancel_transfer
+BANKING77-OOS,finetuned,confidence,related_id_oos,9,how do you determine your exchange rates because one of yours was off when i got cash,0.96864253282547,0.37133464217185974,wrong_exchange_rate_for_cash_withdrawal,wrong_exchange_rate_for_cash_withdrawal
+BANKING77-OOS,finetuned,confidence,related_id_oos,10,the cash withdrawal exchange rate is not correct.,0.9670344591140747,0.37133464217185974,wrong_exchange_rate_for_cash_withdrawal,wrong_exchange_rate_for_cash_withdrawal
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,1,is there a way to change your houses address,0.9590087532997131,0.37133464217185974,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,2,i need to update my address,0.9526408910751343,0.37133464217185974,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,3,how long do i have to wait to get my refund,0.9122204780578613,0.37133464217185974,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,4,does my carrier have coverage in europe,0.8203983902931213,0.37133464217185974,country_support,country_support
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,5,how long does it take the irs to issue a tax refund,0.8118359446525574,0.37133464217185974,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,6,please answer the phone and put it on speaker on the tv,0.7825292348861694,0.37133464217185974,lost_or_stolen_phone,lost_or_stolen_phone
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,7,what is the fee for a cash advance,0.7680693864822388,0.37133464217185974,cash_withdrawal_charge,cash_withdrawal_charge
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,8,can you tell me what credit cards i have open,0.7487818002700806,0.37133464217185974,supported_cards_and_currencies,supported_cards_and_currencies
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,9,can you auto-pilot the car,0.7267082333564758,0.37133464217185974,automatic_top_up,automatic_top_up
+BANKING77-OOS,finetuned,confidence,unrelated_ood_oos,10,how do i make my android phone more secure,0.7244331240653992,0.37133464217185974,lost_or_stolen_phone,lost_or_stolen_phone
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,1,do i have to verify my identity?,0.9713977575302124,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,2,where do i verify my identity?,0.966483473777771,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,3,i got charged and extra fee when i transferred money so why was i charged?,0.9663721919059753,0.597832441329956,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,4,what do you need to verify my identity?,0.96615070104599,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,5,can you provide a reason as to why my transfer did not work?,0.9637464284896851,0.597832441329956,failed_transfer,failed_transfer
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,6,what do i need to verify my identity,0.9635883569717407,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,7,what things do i need to verify my identity?,0.9635351896286011,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,8,what do you need so i can verify my identity?,0.9630518555641174,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,9,can you explain the transfer fee to me?,0.9611479043960571,0.597832441329956,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned,centroid_similarity,related_id_oos,10,i need to verify my identity,0.9609960317611694,0.597832441329956,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,1,how long do i have to wait to get my refund,0.900606632232666,0.597832441329956,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,2,is there a way to change your houses address,0.8870722055435181,0.597832441329956,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,3,i need to update my address,0.87592613697052,0.597832441329956,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,4,look up the conversion rate for the euro to dollar exchange,0.771453320980072,0.597832441329956,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,5,how much of a refund will i get this year,0.7698370218276978,0.597832441329956,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,6,can you tell me what credit cards i have open,0.7453660368919373,0.597832441329956,supported_cards_and_currencies,supported_cards_and_currencies
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,7,what is the fee for a cash advance,0.7315822839736938,0.597832441329956,cash_withdrawal_charge,cash_withdrawal_charge
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,8,does my carrier have coverage in europe,0.7310959100723267,0.597832441329956,country_support,country_support
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,9,how long does it take the irs to issue a tax refund,0.7133786082267761,0.597832441329956,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned,centroid_similarity,unrelated_ood_oos,10,at what age can someone get a card,0.6953603029251099,0.597832441329956,order_physical_card,order_physical_card
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,1,there's a direct debit i wish to dispute,0.9915114045143127,0.36420896649360657,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,2,i made a payment that got charged twice instead of once.,0.9892348647117615,0.36420896649360657,transaction_charged_twice,transaction_charged_twice
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,3,how do i top up with apple pay?,0.9822956919670105,0.36420896649360657,apple_pay_or_google_pay,apple_pay_or_google_pay
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,4,i got charged and extra fee when i transferred money so why was i charged?,0.9793022274971008,0.36420896649360657,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,5,"google pay and top up, i want it, can i get it?",0.9790880680084229,0.36420896649360657,apple_pay_or_google_pay,apple_pay_or_google_pay
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,6,can you explain the transfer fee to me?,0.9783276915550232,0.36420896649360657,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,7,what are my remedies if i think i was charged twice for the same expense?,0.9712116122245789,0.36420896649360657,transaction_charged_twice,transaction_charged_twice
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,8,please help me!  i need to cancel a transaction.,0.9677321314811707,0.36420896649360657,cancel_transfer,cancel_transfer
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,9,how do you determine your exchange rates because one of yours was off when i got cash,0.9661210775375366,0.36420896649360657,wrong_exchange_rate_for_cash_withdrawal,wrong_exchange_rate_for_cash_withdrawal
+BANKING77-OOS,finetuned_autoencoder,confidence,related_id_oos,10,do you use mastercard or visa?,0.9615519642829895,0.36420896649360657,visa_or_mastercard,visa_or_mastercard
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,1,is there a way to change your houses address,0.9483649730682373,0.36420896649360657,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,2,i need to update my address,0.941843569278717,0.36420896649360657,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,3,how long do i have to wait to get my refund,0.8989686369895935,0.36420896649360657,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,4,how long does it take the irs to issue a tax refund,0.8030555248260498,0.36420896649360657,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,5,please answer the phone and put it on speaker on the tv,0.8007289171218872,0.36420896649360657,lost_or_stolen_phone,lost_or_stolen_phone
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,6,does my carrier have coverage in europe,0.7946018576622009,0.36420896649360657,country_support,country_support
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,7,what is the fee for a cash advance,0.7629692554473877,0.36420896649360657,cash_withdrawal_charge,cash_withdrawal_charge
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,8,how do i make my android phone more secure,0.7367808222770691,0.36420896649360657,lost_or_stolen_phone,lost_or_stolen_phone
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,9,can i deposit a check,0.7249846458435059,0.36420896649360657,balance_not_updated_after_cheque_or_cash_deposit,balance_not_updated_after_cheque_or_cash_deposit
+BANKING77-OOS,finetuned_autoencoder,confidence,unrelated_ood_oos,10,answer the phone,0.7182466983795166,0.36420896649360657,lost_or_stolen_phone,lost_or_stolen_phone
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,1,do i have to verify my identity?,0.9727832078933716,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,2,where do i verify my identity?,0.9684937596321106,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,3,what do you need to verify my identity?,0.9681663513183594,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,4,i got charged and extra fee when i transferred money so why was i charged?,0.966425895690918,0.6085420846939087,transfer_fee_charged,transfer_fee_charged
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,5,what do i need to verify my identity,0.9657789468765259,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,6,can you provide a reason as to why my transfer did not work?,0.9657754898071289,0.6085420846939087,failed_transfer,failed_transfer
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,7,what things do i need to verify my identity?,0.9650869369506836,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,8,what do you need so i can verify my identity?,0.96501624584198,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,9,i need to verify my identity,0.9634886980056763,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,related_id_oos,10,what should i do to verify my identity?,0.9624426364898682,0.6085420846939087,why_verify_identity,why_verify_identity
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,1,how long do i have to wait to get my refund,0.8953608870506287,0.6085420846939087,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,2,is there a way to change your houses address,0.8859444856643677,0.6085420846939087,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,3,i need to update my address,0.8796449899673462,0.6085420846939087,edit_personal_details,edit_personal_details
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,4,look up the conversion rate for the euro to dollar exchange,0.7795606851577759,0.6085420846939087,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,5,how much of a refund will i get this year,0.7658934593200684,0.6085420846939087,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,6,what is the fee for a cash advance,0.7461589574813843,0.6085420846939087,cash_withdrawal_charge,cash_withdrawal_charge
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,7,can you tell me what credit cards i have open,0.7443912625312805,0.6085420846939087,supported_cards_and_currencies,supported_cards_and_currencies
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,8,does my carrier have coverage in europe,0.7262886762619019,0.6085420846939087,country_support,country_support
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,9,how long does it take the irs to issue a tax refund,0.7111611366271973,0.6085420846939087,Refund_not_showing_up,Refund_not_showing_up
+BANKING77-OOS,finetuned_autoencoder,centroid_similarity,unrelated_ood_oos,10,at what age can someone get a card,0.7065281867980957,0.6085420846939087,order_physical_card,order_physical_card

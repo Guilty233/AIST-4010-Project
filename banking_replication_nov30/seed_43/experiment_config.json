@@ -1,0 +1,23 @@
+{
+  "seed": 43,
+  "model_name": "C:\\Users\\LIAUWT~1\\AppData\\Local\\Temp\\aist_banking_replication\\banking77_matching_inputs_v1\\minilm",
+  "datasets": [
+    "banking77_oos"
+  ],
+  "methods": [
+    "finetuned",
+    "finetuned_autoencoder"
+  ],
+  "target_supported_acceptance": 0.95,
+  "max_length": 64,
+  "batch_size": 64,
+  "finetune_epochs": 6,
+  "frozen_head_epochs": 30,
+  "encoder_lr": 2e-05,
+  "head_lr": 0.0005,
+  "frozen_head_lr": 0.002,
+  "autoencoder_loss_weight": 0.1,
+  "quick_run": false,
+  "clinc_commit": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "banking_commit": "fa9553312b1dba54b1be0aae2d30b13171f898e5"
+}

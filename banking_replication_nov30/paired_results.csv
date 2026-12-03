@@ -1,0 +1,9 @@
+run,rule,standard_FAR,reconstruction_FAR,difference_pp,fixed_by_reconstruction,introduced,paired_ci_low,paired_ci_high,mcnemar_exact_p
+seed_42,confidence,55.0,55.648,0.648,21,28,-0.556,1.944,0.3916
+seed_42,centroid_similarity,43.981,44.167,0.185,13,15,-0.833,1.111,0.8506
+seed_43,confidence,50.185,49.722,-0.463,31,26,-1.852,0.926,0.5966
+seed_43,centroid_similarity,45.185,45.648,0.463,10,15,-0.463,1.389,0.4244
+seed_44,confidence,50.463,49.907,-0.556,21,15,-1.667,0.556,0.405
+seed_44,centroid_similarity,45.278,45.0,-0.278,13,10,-1.111,0.556,0.6776
+sensitivity_42,confidence,56.111,56.389,0.278,20,23,-0.926,1.481,0.7608
+sensitivity_42,centroid_similarity,45.463,45.648,0.185,15,17,-0.833,1.204,0.8601

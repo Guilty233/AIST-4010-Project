@@ -1,0 +1,1081 @@
+row,text,truth,prediction,score,threshold,accepted
+0,i need to know your exchange rates.,oos,card_payment_wrong_exchange_rate,0.8232351,0.597832441329956,True
+1,what exchange rates do you offer?,oos,card_payment_wrong_exchange_rate,0.79589605,0.597832441329956,True
+2,how did you come up with your exchange rates?,oos,card_payment_wrong_exchange_rate,0.8760934,0.597832441329956,True
+3,where do you guys acquire your exchange rate?,oos,card_payment_wrong_exchange_rate,0.7946129,0.597832441329956,True
+4,how do i find the exchange rate?,oos,card_payment_wrong_exchange_rate,0.8501919,0.597832441329956,True
+5,what are your international exchange rates?,oos,card_payment_wrong_exchange_rate,0.8201763,0.597832441329956,True
+6,how often do your exchange rates change,oos,card_payment_wrong_exchange_rate,0.7473581,0.597832441329956,True
+7,please advise what is the exchange rate,oos,card_payment_wrong_exchange_rate,0.8640064,0.597832441329956,True
+8,how are exchange rates calculated?,oos,card_payment_wrong_exchange_rate,0.8374654,0.597832441329956,True
+9,what are exchange rates based on,oos,card_payment_wrong_exchange_rate,0.8116323,0.597832441329956,True
+10,what are exchange rates,oos,card_payment_wrong_exchange_rate,0.8461945,0.597832441329956,True
+11,what are the most current exchange rates?,oos,card_payment_wrong_exchange_rate,0.79388416,0.597832441329956,True
+12,can you explain your exchange rate policy to me?,oos,card_payment_wrong_exchange_rate,0.8714856,0.597832441329956,True
+13,is it a good time to exchange?,oos,exchange_charge,0.5044955,0.597832441329956,False
+14,what is the exchange rate like on this app?,oos,card_payment_wrong_exchange_rate,0.84698033,0.597832441329956,True
+15,do you have a list of exchange rates?,oos,card_payment_wrong_exchange_rate,0.7724277,0.597832441329956,True
+16,can you tell me where you get your exchange rates?,oos,card_payment_wrong_exchange_rate,0.8060294,0.597832441329956,True
+17,will i get a curreng foreign exchange rate?,oos,card_payment_wrong_exchange_rate,0.83186543,0.597832441329956,True
+18,what currencies is an exchange rate calculated in?,oos,card_payment_wrong_exchange_rate,0.80372965,0.597832441329956,True
+19,where do you get your exchange rates from?,oos,card_payment_wrong_exchange_rate,0.78232646,0.597832441329956,True
+20,what is the base of the exchange rates?,oos,card_payment_wrong_exchange_rate,0.7800307,0.597832441329956,True
+21,what exchange rate do you use?,oos,card_payment_wrong_exchange_rate,0.83934724,0.597832441329956,True
+22,the exchange rates are?,oos,card_payment_wrong_exchange_rate,0.84222335,0.597832441329956,True
+23,what do you base your exchange rates on?,oos,card_payment_wrong_exchange_rate,0.8150458,0.597832441329956,True
+24,what foreign exchange rate will you use?,oos,card_payment_wrong_exchange_rate,0.81015813,0.597832441329956,True
+25,how much will i get with the exchange rate?,oos,card_payment_wrong_exchange_rate,0.8215266,0.597832441329956,True
+26,the exchange rate would be?,oos,card_payment_wrong_exchange_rate,0.8590573,0.597832441329956,True
+27,what is the exchange rate like?,oos,card_payment_wrong_exchange_rate,0.84146845,0.597832441329956,True
+28,how do your exchange rates work?,oos,card_payment_wrong_exchange_rate,0.8606586,0.597832441329956,True
+29,what is the exchange rate?,oos,card_payment_wrong_exchange_rate,0.8480681,0.597832441329956,True
+30,where did your guys exchange rates come from?,oos,card_payment_wrong_exchange_rate,0.85288846,0.597832441329956,True
+31,how are you determining your exchange rates?,oos,card_payment_wrong_exchange_rate,0.83214426,0.597832441329956,True
+32,i'm trying to figure out the current exchange rate.,oos,card_payment_wrong_exchange_rate,0.8452261,0.597832441329956,True
+33,from where are you getting your exchange rates?,oos,card_payment_wrong_exchange_rate,0.8186062,0.597832441329956,True
+34,can you tell me the foreign exchange rate?,oos,card_payment_wrong_exchange_rate,0.8207355,0.597832441329956,True
+35,why do your exchange rates change,oos,card_payment_wrong_exchange_rate,0.86237955,0.597832441329956,True
+36,what kind of foreign exchange rate will i get when i exchange my money?,oos,wrong_exchange_rate_for_cash_withdrawal,0.7645279,0.597832441329956,True
+37,what is my foreign exchange rate?,oos,card_payment_wrong_exchange_rate,0.84129965,0.597832441329956,True
+38,when does the rate get determined,oos,card_payment_wrong_exchange_rate,0.43149418,0.597832441329956,False
+39,what is the current exchange rate for me?,oos,card_payment_wrong_exchange_rate,0.8242949,0.597832441329956,True
+40,i need my card now!,oos,order_physical_card,0.8089781,0.597832441329956,True
+41,my card was not in the mail again can you advise?,oos,card_arrival,0.69558257,0.597832441329956,True
+42,i need my card quick,oos,order_physical_card,0.6589737,0.597832441329956,True
+43,how long will it take to get to me?,oos,transfer_timing,0.7186033,0.597832441329956,True
+44,i'm just wondering when my card will get here.,oos,card_arrival,0.75539565,0.597832441329956,True
+45,can you get me my card fast?,oos,card_arrival,0.58129805,0.597832441329956,False
+46,how long will it take to deliver something to us?,oos,transfer_timing,0.6338606,0.597832441329956,True
+47,"i live in the us, how long will it take for delivery?",oos,transfer_timing,0.72095615,0.597832441329956,True
+48,when can i expect my card to be delivered to the us?,oos,card_arrival,0.5898002,0.597832441329956,False
+49,i need my card quickly,oos,card_arrival,0.6227168,0.597832441329956,True
+50,does delivery to the us take long?,oos,transfer_timing,0.7167829,0.597832441329956,True
+51,how long will it take to arrive?,oos,transfer_timing,0.6608183,0.597832441329956,True
+52,can i have my card delivered on a specific day?,oos,card_arrival,0.7749413,0.597832441329956,True
+53,what is the difference between standard and express delivery?,oos,supported_cards_and_currencies,0.37653896,0.597832441329956,False
+54,can it be delivered by a specific date?,oos,card_arrival,0.4719717,0.597832441329956,False
+55,may i choose when it's delivered?,oos,card_arrival,0.48295337,0.597832441329956,False
+56,i need it delivered on a certain date.,oos,card_arrival,0.55245435,0.597832441329956,False
+57,when should i expect my card?,oos,card_arrival,0.70407486,0.597832441329956,True
+58,how long does it take to get my card? can i choose when to receive it?,oos,card_arrival,0.8035056,0.597832441329956,True
+59,how long will it take for the card to arrive?,oos,card_arrival,0.8432734,0.597832441329956,True
+60,how fast can you deliver?,oos,transfer_timing,0.605099,0.597832441329956,True
+61,"ordered awhile back, what is the eta in the us?",oos,pending_card_payment,0.5078366,0.597832441329956,False
+62,how long should i expect for the card to arrive?,oos,card_arrival,0.83390605,0.597832441329956,True
+63,whats the delivery time to the united states?,oos,transfer_timing,0.69883144,0.597832441329956,True
+64,when will the card arrive?,oos,card_arrival,0.83108824,0.597832441329956,True
+65,send my card as soon as you are able to.,oos,card_arrival,0.7514862,0.597832441329956,True
+66,when are cards delivered?,oos,card_arrival,0.77906144,0.597832441329956,True
+67,how long does shipping take to get to a us destination?,oos,transfer_timing,0.7170768,0.597832441329956,True
+68,can i get my card expedited?,oos,card_arrival,0.69581884,0.597832441329956,True
+69,how long until my card is delivered?,oos,card_arrival,0.8719455,0.597832441329956,True
+70,i need my card to come as soon as possible.,oos,card_arrival,0.7260237,0.597832441329956,True
+71,when can i expect to receive my new card?,oos,card_arrival,0.843941,0.597832441329956,True
+72,i am waiting for my card to arrive.,oos,card_arrival,0.8637266,0.597832441329956,True
+73,i need my card as soon as possible.,oos,card_arrival,0.73137796,0.597832441329956,True
+74,i need it delivered by saturday.,oos,card_arrival,0.55583555,0.597832441329956,False
+75,what's the u.s. delivery time?,oos,transfer_timing,0.6786937,0.597832441329956,True
+76,when will my card arrive?,oos,card_arrival,0.8420806,0.597832441329956,True
+77,can i choose a date for delivery?,oos,card_arrival,0.51241744,0.597832441329956,False
+78,can i make sure my card is delivered on a specific day?,oos,card_arrival,0.8371365,0.597832441329956,True
+79,can i have it be delivered at a certain time?,oos,card_arrival,0.4646098,0.597832441329956,False
+80,i've tried my card a bunch of times and it never worked.,oos,declined_card_payment,0.6347704,0.597832441329956,True
+81,i can't get my card to work.,oos,declined_card_payment,0.64868057,0.597832441329956,True
+82,my card appears to be broken how can i fix it?,oos,declined_card_payment,0.45530948,0.597832441329956,False
+83,how do i know why my card isn't working?,oos,declined_card_payment,0.6509023,0.597832441329956,True
+84,my card broke.,oos,declined_card_payment,0.5194075,0.597832441329956,False
+85,my card won't work.,oos,declined_card_payment,0.6576205,0.597832441329956,True
+86,why is my card not working?,oos,declined_card_payment,0.662069,0.597832441329956,True
+87,can you please identify the problem with my bank card?,oos,cash_withdrawal_not_recognised,0.44606808,0.597832441329956,False
+88,how do i unblock my card using the app?,oos,card_linking,0.50178313,0.597832441329956,False
+89,my card does not work,oos,declined_card_payment,0.6579767,0.597832441329956,True
+90,how can i get my physical card to work?,oos,order_physical_card,0.8035633,0.597832441329956,True
+91,can someone assist me by explaining why my card is not working?,oos,declined_card_payment,0.6555442,0.597832441329956,True
+92,help me.  my card doesn't work.,oos,declined_card_payment,0.6263596,0.597832441329956,True
+93,can a card stop working?,oos,declined_card_payment,0.59070265,0.597832441329956,False
+94,i think my card is broken,oos,declined_card_payment,0.47077382,0.597832441329956,False
+95,why isn't my card working?,oos,declined_card_payment,0.6510416,0.597832441329956,True
+96,my card isn't working anymore.,oos,declined_card_payment,0.50945115,0.597832441329956,False
+97,my card was declined today when eating and i need to know what's wrong.,oos,declined_card_payment,0.8087206,0.597832441329956,True
+98,my card doesn't work.,oos,declined_card_payment,0.6447346,0.597832441329956,True
+99,how can i resolve a problem where my card won't go through at all?,oos,declined_card_payment,0.6701059,0.597832441329956,True
+100,my actual card isn't working.,oos,declined_card_payment,0.5255148,0.597832441329956,False
+101,is my card broken?,oos,declined_card_payment,0.47993863,0.597832441329956,False
+102,i broke my card,oos,card_linking,0.43838996,0.597832441329956,False
+103,my card stopped working,oos,declined_card_payment,0.6464611,0.597832441329956,True
+104,"my card is broke, what do i do?",oos,card_about_to_expire,0.5553051,0.597832441329956,False
+105,"i tried using my card today and it's not working, can you help me?",oos,declined_card_payment,0.6269424,0.597832441329956,True
+106,my card stopped working when i use it,oos,declined_card_payment,0.63724315,0.597832441329956,True
+107,i can't use my card.,oos,declined_card_payment,0.58443516,0.597832441329956,False
+108,need help with my card. it's not working.,oos,declined_card_payment,0.63802433,0.597832441329956,True
+109,i cannot use my card.,oos,declined_card_payment,0.5861268,0.597832441329956,False
+110,the card i've got seems to be broken.,oos,declined_card_payment,0.43656015,0.597832441329956,False
+111,my card isn't working,oos,declined_card_payment,0.6382545,0.597832441329956,True
+112,my card suddenly quit working.,oos,declined_card_payment,0.47662103,0.597832441329956,False
+113,i have tried to use my card several times and it does not work.,oos,declined_card_payment,0.553879,0.597832441329956,False
+114,the card i have doesn't work.,oos,declined_card_payment,0.6243136,0.597832441329956,True
+115,my card doesn't accept any transaction at all. what's wrong??,oos,declined_cash_withdrawal,0.6145146,0.597832441329956,True
+116,how can i check if my card is working?,oos,card_arrival,0.54756737,0.597832441329956,False
+117,nothing goes through on my card.,oos,declined_card_payment,0.5848783,0.597832441329956,False
+118,how do i find out why my card won't work?,oos,declined_card_payment,0.64296484,0.597832441329956,True
+119,"could it be that i deactivated my card, its not working?",oos,activate_my_card,0.5182262,0.597832441329956,False
+120,"my entire gym bag, including my wallet, was stolen out of my locker today. everything in my wallet is gone - how do i block the card to make it can't be used?",oos,lost_or_stolen_phone,0.6142489,0.597832441329956,True
+121,i can't find my card and think it may have been stolen.,oos,card_arrival,0.6334978,0.597832441329956,True
+122,"someone stole my card. i need to report it stolen. i made a police report already, but how do i report it with you?",oos,card_arrival,0.5181284,0.597832441329956,False
+123,"i cant find my card, it's gone.",oos,card_arrival,0.66770065,0.597832441329956,True
+124,my card is lost! what can i do?,oos,card_arrival,0.5541239,0.597832441329956,False
+125,i lost my card,oos,card_arrival,0.5588576,0.597832441329956,False
+126,oh no!  i lost my card!  help!,oos,card_linking,0.58523536,0.597832441329956,False
+127,"i believe my card has been stolen, what can i do about this situation? it's urgent.",oos,lost_or_stolen_phone,0.6639371,0.597832441329956,True
+128,help! someone stole my card!,oos,card_linking,0.5742666,0.597832441329956,False
+129,help.  i have a stolen card!,oos,lost_or_stolen_phone,0.6125816,0.597832441329956,True
+130,"card is lost, please help",oos,card_arrival,0.5874339,0.597832441329956,False
+131,how do i report my card stolen?,oos,card_arrival,0.53819865,0.597832441329956,False
+132,my card is gone i think it was stolen,oos,card_linking,0.61925155,0.597832441329956,True
+133,is a copy of the police report necessary for completing the report process?,oos,edit_personal_details,0.4411565,0.597832441329956,False
+134,i lost my wallet today with all my credit cards. will you please block the card and send a replacement?,oos,cash_withdrawal_not_recognised,0.4049194,0.597832441329956,False
+135,how do i deal with a stolen card?,oos,card_arrival,0.56495607,0.597832441329956,False
+136,can you freeze my card it was stolen,oos,card_linking,0.5755626,0.597832441329956,False
+137,help!  i can't find my card.,oos,card_arrival,0.66885626,0.597832441329956,True
+138,what should i do if i lost my card?,oos,card_linking,0.587849,0.597832441329956,False
+139,i need help with a lost card,oos,card_arrival,0.5665275,0.597832441329956,False
+140,i think my card was stolen.,oos,lost_or_stolen_phone,0.60590607,0.597832441329956,True
+141,"someone stole my wallet earlier today, not sure exactly when, probably on piccadilly circus. can you check if there were any attempts to use the card and obviously block it?",oos,cash_withdrawal_not_recognised,0.56288946,0.597832441329956,False
+142,i think i lost my card . i dont know how long it has been missing. can you see if maybe someone else has been using it?,oos,card_arrival,0.62976784,0.597832441329956,True
+143,how can i freeze a stolen card?,oos,card_linking,0.5415854,0.597832441329956,False
+144,what should i do if my card is missing?,oos,card_arrival,0.58877623,0.597832441329956,False
+145,my bags were stolen. i need a new card but need to cancel the stolen one.,oos,request_refund,0.50611335,0.597832441329956,False
+146,somehow i am missing my card.  what should i do?,oos,card_linking,0.66420424,0.597832441329956,True
+147,my card was taken from me,oos,card_arrival,0.5548634,0.597832441329956,False
+148,my card got lost.,oos,card_arrival,0.4767868,0.597832441329956,False
+149,some idiot stole my card.,oos,declined_card_payment,0.42530555,0.597832441329956,False
+150,how do i report my card lost or stolen?,oos,card_arrival,0.5665251,0.597832441329956,False
+151,my card is lost! what do i do now?,oos,card_arrival,0.56440353,0.597832441329956,False
+152,i'm in spain and my stuff has been stolen. my card was with it and i need a new one shipped and the old one frozen.,oos,request_refund,0.4276433,0.597832441329956,False
+153,i believe my credit card was stolen.,oos,cash_withdrawal_not_recognised,0.5328157,0.597832441329956,False
+154,how do i report a stolen card?,oos,card_arrival,0.5333624,0.597832441329956,False
+155,"somebody has stolen my card, i need help please.",oos,lost_or_stolen_phone,0.66590023,0.597832441329956,True
+156,i cannot find my credit card.,oos,card_arrival,0.521979,0.597832441329956,False
+157,are you able to locate my card?,oos,card_arrival,0.71337336,0.597832441329956,True
+158,my card got stolen!,oos,card_arrival,0.5581,0.597832441329956,False
+159,help me please!  my card was stolen!,oos,card_linking,0.61714303,0.597832441329956,True
+160,how old do i need to be to get an account for myself,oos,why_verify_identity,0.5560642,0.597832441329956,False
+161,how young can i be to open my own account?,oos,why_verify_identity,0.42715272,0.597832441329956,False
+162,how old do i have to be?,oos,country_support,0.38376147,0.597832441329956,False
+163,can i open an account for a child?,oos,why_verify_identity,0.54524386,0.597832441329956,False
+164,how old do we have to be?,oos,country_support,0.38008183,0.597832441329956,False
+165,how do i go about setting up an account for my daughter?,oos,why_verify_identity,0.4844499,0.597832441329956,False
+166,is there an age minimum?,oos,disposable_card_limits,0.18896203,0.597832441329956,False
+167,what is the youngest age in order to have an account?,oos,why_verify_identity,0.4340195,0.597832441329956,False
+168,what age do i have to be?,oos,country_support,0.34994268,0.597832441329956,False
+169,can my daughter open an account?,oos,why_verify_identity,0.5318694,0.597832441329956,False
+170,what is the minimum age to open an account?,oos,transfer_timing,0.34818637,0.597832441329956,False
+171,what is the minimum age?,oos,transfer_timing,0.20368786,0.597832441329956,False
+172,i am only 17. can i make an account?,oos,why_verify_identity,0.44964048,0.597832441329956,False
+173,could i open an account for my children?,oos,why_verify_identity,0.551842,0.597832441329956,False
+174,what is the age to open an account?,oos,transfer_timing,0.4040149,0.597832441329956,False
+175,how do i open up an account for my child?,oos,why_verify_identity,0.50457096,0.597832441329956,False
+176,can i open a bank account for my newborn baby?,oos,supported_cards_and_currencies,0.3556896,0.597832441329956,False
+177,how old do i have to be to open an account?,oos,why_verify_identity,0.49446046,0.597832441329956,False
+178,do you offer services for children to have money saving experience?,oos,supported_cards_and_currencies,0.35058194,0.597832441329956,False
+179,if my kids wanted to use your service how old would they have to be?,oos,transfer_timing,0.3225963,0.597832441329956,False
+180,can my 19 year old daughter open a savings account at the bank?,oos,supported_cards_and_currencies,0.2919284,0.597832441329956,False
+181,how old do you have to be to get an account?,oos,why_verify_identity,0.5372453,0.597832441329956,False
+182,what's the minimum age for opening an account?,oos,transfer_timing,0.36713564,0.597832441329956,False
+183,"i would like an account for my children, how do i go about doing this?",oos,why_verify_identity,0.6043097,0.597832441329956,True
+184,can my children have their own account?,oos,why_verify_identity,0.60683024,0.597832441329956,True
+185,is it possible to open an account for my children?,oos,why_verify_identity,0.5675578,0.597832441329956,False
+186,do my kids have to be a certain age to use this service?,oos,country_support,0.2770293,0.597832441329956,False
+187,how old do you have to be to be able to open an account?,oos,why_verify_identity,0.50208414,0.597832441329956,False
+188,is there an age limit?,oos,disposable_card_limits,0.19251901,0.597832441329956,False
+189,what are the age requirements for opening an account?,oos,why_verify_identity,0.43805936,0.597832441329956,False
+190,will i be able to open an account for my daughter,oos,why_verify_identity,0.533618,0.597832441329956,False
+191,how old do i need to be to open an account?,oos,why_verify_identity,0.504877,0.597832441329956,False
+192,what age can sign up for services?,oos,country_support,0.41997212,0.597832441329956,False
+193,how old do my kids have to be to use your service?,oos,country_support,0.3200243,0.597832441329956,False
+194,what age do my kids need to be to use your service?,oos,country_support,0.25737616,0.597832441329956,False
+195,how old do my children need to be to open an account?,oos,why_verify_identity,0.48016214,0.597832441329956,False
+196,how old does my kids need to be to open an account?,oos,why_verify_identity,0.48041946,0.597832441329956,False
+197,how young can someone be in order to open an account?,oos,why_verify_identity,0.4669971,0.597832441329956,False
+198,what is the youngest someone can be to open an account?,oos,why_verify_identity,0.42492226,0.597832441329956,False
+199,how old does one have to be to have an account with the bank?,oos,country_support,0.4746611,0.597832441329956,False
+200,how do i get my pin unlocked?,oos,change_pin,0.75103235,0.597832441329956,True
+201,where can i view my pin?,oos,change_pin,0.76099455,0.597832441329956,True
+202,will you reinstate my pin?,oos,change_pin,0.86458325,0.597832441329956,True
+203,i accidentally blocked my pin. how do i reset it?,oos,change_pin,0.76368815,0.597832441329956,True
+204,how do i unblock my pin after entering it wrong too many times?,oos,declined_cash_withdrawal,0.6707517,0.597832441329956,True
+205,i used the wrong ping too many times and now the account is blocked.  how do i unblock?,oos,declined_cash_withdrawal,0.3654655,0.597832441329956,False
+206,i need help because i drunken blocked my card?,oos,declined_cash_withdrawal,0.47783357,0.597832441329956,False
+207,"how do i reset my pin, i can't seem to use my card?",oos,change_pin,0.80123746,0.597832441329956,True
+208,"when i put the wrong pin too much, i got blocked, so can you help me unblock my pin",oos,declined_cash_withdrawal,0.6756634,0.597832441329956,True
+209,"my pin was blocked, how do i make it so i can use it?",oos,declined_cash_withdrawal,0.6745653,0.597832441329956,True
+210,how many tries do i have to enter my pin before i'm blocked?,oos,declined_cash_withdrawal,0.6235934,0.597832441329956,True
+211,what should i do if i've tried to enter my pin too often?,oos,declined_cash_withdrawal,0.6498548,0.597832441329956,True
+212,i have exceeded the number of times i can try my pin,oos,declined_cash_withdrawal,0.4537804,0.597832441329956,False
+213,how can i unblock a blocked pin number for my account?,oos,beneficiary_not_allowed,0.5726933,0.597832441329956,False
+214,what do i do if the bank machine won't accept my pin attempts anymore?,oos,declined_cash_withdrawal,0.6972877,0.597832441329956,True
+215,can you unlock my pin? i think i entered the wrong pin too many times.,oos,change_pin,0.71804893,0.597832441329956,True
+216,how do i deal with a blocked pin?,oos,declined_cash_withdrawal,0.67916,0.597832441329956,True
+217,"i attempted to use my card while i was intoxicated, and i failed to input my pin, and the machine kept my card. how soon can i have it back?",oos,declined_cash_withdrawal,0.5876852,0.597832441329956,False
+218,can i unblock my card using the app?,oos,card_linking,0.55388135,0.597832441329956,False
+219,i'v exhausted all the of times i can try my pin,oos,declined_cash_withdrawal,0.51694393,0.597832441329956,False
+220,how can i unlock my pin from too many tries?,oos,declined_cash_withdrawal,0.6062572,0.597832441329956,True
+221,help! i forgot my pin and have been locked out of using my card.,oos,change_pin,0.7944094,0.597832441329956,True
+222,"my account is blocked, how do i log in now",oos,declined_cash_withdrawal,0.41804022,0.597832441329956,False
+223,why did i get blocked?,oos,declined_cash_withdrawal,0.42940998,0.597832441329956,False
+224,are you able to unblock my pin?,oos,declined_cash_withdrawal,0.678036,0.597832441329956,True
+225,can you assist me with unblocking my pin? i put it in wrong too many times.,oos,declined_cash_withdrawal,0.70393217,0.597832441329956,True
+226,i entered the wrong pin too many times and now i am blocked.  help me unblock!,oos,declined_cash_withdrawal,0.59095687,0.597832441329956,False
+227,"my pins seems to be blocked, can you unblock it please",oos,declined_cash_withdrawal,0.5409244,0.597832441329956,False
+228,can you unblock my pin after too many wrong pin attempts?,oos,declined_cash_withdrawal,0.6879071,0.597832441329956,True
+229,what can you do to unblock my pin?,oos,declined_cash_withdrawal,0.69080603,0.597832441329956,True
+230,"my pin is blocked, what do i do?",oos,declined_cash_withdrawal,0.650113,0.597832441329956,True
+231,can i reactivate my pin?,oos,change_pin,0.8686543,0.597832441329956,True
+232,how do i reset my pin?,oos,change_pin,0.85442114,0.597832441329956,True
+233,can i unblock my pin?,oos,change_pin,0.7497196,0.597832441329956,True
+234,how do i unblock my pin?,oos,declined_cash_withdrawal,0.71816856,0.597832441329956,True
+235,"my card's frozen, what can i do?",oos,reverted_card_payment?,0.33498886,0.597832441329956,False
+236,how can i unlock the pin?,oos,change_pin,0.7708778,0.597832441329956,True
+237,"since my pin is blocked, would you help me unblock it?",oos,change_pin,0.70505786,0.597832441329956,True
+238,my pin is not working and i need assistance.,oos,declined_cash_withdrawal,0.66067517,0.597832441329956,True
+239,,oos,change_pin,0.15279041,0.597832441329956,False
+240,where can i get my pin unblocked?,oos,declined_cash_withdrawal,0.61677057,0.597832441329956,True
+241,are contactless payments enabled on my new card?,oos,activate_my_card,0.3893853,0.597832441329956,False
+242,my contanctless has stopped working,oos,declined_cash_withdrawal,0.5259746,0.597832441329956,False
+243,what is required documents for new card process ?,oos,order_physical_card,0.7383201,0.597832441329956,True
+244,"i don't know what's wrong, my contactless stopped working. tried it in a few different places today and it didn't work in any of them.",oos,failed_transfer,0.44620323,0.597832441329956,False
+245,how do i get the contactless feature to work for my card?,oos,card_linking,0.36056465,0.597832441329956,False
+246,i tried to pay contactless at the bus today and it didn't work. any ideas why?,oos,beneficiary_not_allowed,0.5238923,0.597832441329956,False
+247,i've been unable to pay contactless with my card for over a week now. is there a way to fix this issue?,oos,declined_card_payment,0.5788724,0.597832441329956,False
+248,do you know why my contactless won't work?,oos,failed_transfer,0.4873599,0.597832441329956,False
+249,my contactless payments have not been completed successfully.,oos,transfer_not_received_by_recipient,0.4622407,0.597832441329956,False
+250,do i need to replace my card if it didn't work when i tried to pay contactless at the shop today?,oos,declined_card_payment,0.620435,0.597832441329956,True
+251,for some reason my contactless has stopped working. i don't know what the problem is. what can i do?,oos,failed_transfer,0.45311213,0.597832441329956,False
+252,"i couldn't use my contactless this morning, it wasn't accepted.",oos,declined_transfer,0.5939566,0.597832441329956,False
+253,contactless isn't working for me,oos,transfer_not_received_by_recipient,0.46519998,0.597832441329956,False
+254,why wouldn't the contactless payment work when i tried to pay at the bus today?,oos,failed_transfer,0.48959622,0.597832441329956,False
+255,how do i check my security settings to allow contactless pay?,oos,beneficiary_not_allowed,0.34076577,0.597832441329956,False
+256,what can i do if contactless doesn't work?,oos,beneficiary_not_allowed,0.52314794,0.597832441329956,False
+257,fix my contactless,oos,edit_personal_details,0.49289215,0.597832441329956,False
+258,how can i make my contactless work for the metro?,oos,apple_pay_or_google_pay,0.2560718,0.597832441329956,False
+259,my contactless is not working,oos,failed_transfer,0.43154007,0.597832441329956,False
+260,can you help my fix my contactless?,oos,edit_personal_details,0.5618042,0.597832441329956,False
+261,for some reason my contactless won't work for me.,oos,failed_transfer,0.4735036,0.597832441329956,False
+262,i'm unable to use contactless payments for purchases.,oos,beneficiary_not_allowed,0.45104042,0.597832441329956,False
+263,"when i tried to pay for my bus ride, the contactless payment wouldn't work. how can i prevent this in the future?",oos,beneficiary_not_allowed,0.44410464,0.597832441329956,False
+264,the nfc payment wouldn't work on the bus today. help?,oos,declined_card_payment,0.44685167,0.597832441329956,False
+265,"i wanted to use my card contactless but it doesn't seem to be working, what could be the problem?",oos,declined_card_payment,0.40060252,0.597832441329956,False
+266,how do i make contactless work,oos,verify_top_up,0.28209507,0.597832441329956,False
+267,what is the charges for new card?,oos,card_about_to_expire,0.63291824,0.597832441329956,True
+268,the contactless i have won't work.,oos,failed_transfer,0.50652516,0.597832441329956,False
+269,why isn't my contactless not working?,oos,failed_transfer,0.42891032,0.597832441329956,False
+270,i wanted to use my contactless at the metro today but it didn't accept it!,oos,transfer_not_received_by_recipient,0.4015608,0.597832441329956,False
+271,it didnt work when i tried to pay contactless at the bus today. why?,oos,beneficiary_not_allowed,0.52261007,0.597832441329956,False
+272,i am not able to do contactless.,oos,transfer_not_received_by_recipient,0.4968853,0.597832441329956,False
+273,how do i use contactless payments?,oos,beneficiary_not_allowed,0.23485312,0.597832441329956,False
+274,help me with my contactless which isn't working.,oos,failed_transfer,0.46021417,0.597832441329956,False
+275,how can i fix a problem where contactless isn't working?,oos,failed_transfer,0.4739138,0.597832441329956,False
+276,how do i use contactless pay?,oos,apple_pay_or_google_pay,0.34724697,0.597832441329956,False
+277,how do i enable contactless pay?,oos,apple_pay_or_google_pay,0.40051353,0.597832441329956,False
+278,do i need to make a regular payment before a contactless one?,oos,request_refund,0.2527627,0.597832441329956,False
+279,how can i find out where my contactless works?,oos,edit_personal_details,0.5087565,0.597832441329956,False
+280,should i reinstall the payment app?,oos,card_payment_not_recognised,0.5645535,0.597832441329956,False
+281,how much do you charge to accept transfers,oos,transfer_fee_charged,0.8081875,0.597832441329956,True
+282,i would like to make a transfer. how much does it cost?,oos,transfer_fee_charged,0.7734989,0.597832441329956,True
+283,"i need to make a transfer, what will the fee be?",oos,transfer_fee_charged,0.88508654,0.597832441329956,True
+284,if i make a top-up are there charges applied?,oos,pending_top_up,0.42174128,0.597832441329956,False
+285,can i also transfer with swift?,oos,exchange_via_app,0.3698311,0.597832441329956,False
+286,are swift transfers accepted?,oos,failed_transfer,0.45474505,0.597832441329956,False
+287,i would like to refill my account using swift.,oos,request_refund,0.29104263,0.597832441329956,False
+288,do i have to pay for topping up by transfer?,oos,transfer_fee_charged,0.4502949,0.597832441329956,False
+289,are there any sort of fees involved for top of transfers?,oos,transfer_fee_charged,0.8217431,0.597832441329956,True
+290,is it possible to get a transfer from swift?,oos,beneficiary_not_allowed,0.31810328,0.597832441329956,False
+291,do i have to pay any fees in order to receive money?,oos,card_payment_fee_charged,0.56897867,0.597832441329956,False
+292,how much am i charged to receive money?,oos,card_payment_fee_charged,0.63062096,0.597832441329956,True
+293,will you deal with swift transfers?,oos,failed_transfer,0.5076579,0.597832441329956,False
+294,will there be any charges for money received?,oos,card_payment_fee_charged,0.5617013,0.597832441329956,False
+295,will a transfer incur a fee?,oos,transfer_fee_charged,0.92262447,0.597832441329956,True
+296,are there charges for receiving a sepa transfer?,oos,transfer_fee_charged,0.55545926,0.597832441329956,False
+297,if i transfer money from my bank to top-up my account will i be charged?,oos,transfer_fee_charged,0.526573,0.597832441329956,False
+298,will i be charged if someone needs to send me money?,oos,transfer_fee_charged,0.5219656,0.597832441329956,False
+299,what are the fees for top-ups?,oos,pending_top_up,0.43772838,0.597832441329956,False
+300,will topping up by transfer lead to a charge on my account?,oos,transfer_fee_charged,0.5922334,0.597832441329956,False
+301,what are the charges for receiving money?,oos,card_payment_fee_charged,0.58105105,0.597832441329956,False
+302,what is the fee to receive money?,oos,card_payment_fee_charged,0.6726332,0.597832441329956,True
+303,how much am i charged for a sepa transfer?,oos,transfer_fee_charged,0.6588041,0.597832441329956,True
+304,how much is the fee for a sepa transfer?,oos,transfer_fee_charged,0.69352615,0.597832441329956,True
+305,what'll it charge me for a sepa transfer?,oos,transfer_fee_charged,0.62627906,0.597832441329956,True
+306,is there a charge for topping up by transfer?,oos,transfer_fee_charged,0.63526416,0.597832441329956,True
+307,do you do swift transfers?,oos,failed_transfer,0.4470384,0.597832441329956,False
+308,should i expect to be charged for topping up by transfer?,oos,transfer_fee_charged,0.59841317,0.597832441329956,True
+309,will i be charged for a sepa transfer?,oos,transfer_fee_charged,0.6241265,0.597832441329956,True
+310,is there a fee for a transfer? if so how much will it be?,oos,transfer_fee_charged,0.8775991,0.597832441329956,True
+311,please tell me about swift transfers at this bank.,oos,transfer_fee_charged,0.45879298,0.597832441329956,False
+312,is there a fee for transfer top-up?,oos,transfer_fee_charged,0.6822964,0.597832441329956,True
+313,can you tell me what the transfer policy is?,oos,transfer_fee_charged,0.6115061,0.597832441329956,True
+314,is a swift transfer okay?,oos,failed_transfer,0.517306,0.597832441329956,False
+315,will i be charged a fee if i receive a sepa transfer,oos,transfer_fee_charged,0.697337,0.597832441329956,True
+316,"when topping up by transfer, will i be charged?",oos,transfer_fee_charged,0.60693306,0.597832441329956,True
+317,what us the fee to transfer money from my bank?,oos,transfer_fee_charged,0.7767097,0.597832441329956,True
+318,do i get charged if i am getting money?,oos,card_payment_fee_charged,0.5938618,0.597832441329956,False
+319,can you tell me the total cost of a transfer?,oos,transfer_fee_charged,0.81837404,0.597832441329956,True
+320,please help me!  i need to cancel a transaction.,oos,cancel_transfer,0.92702127,0.597832441329956,True
+321,can you limit my top up?,oos,top_up_failed,0.65177655,0.597832441329956,True
+322,am i free to top-up as much as i want?,oos,pending_top_up,0.50825477,0.597832441329956,False
+323,is there a top up limit for my account?,oos,pending_top_up,0.5389837,0.597832441329956,False
+324,what is the limit to top up?,oos,disposable_card_limits,0.5644711,0.597832441329956,False
+325,how much money can i top up?,oos,supported_cards_and_currencies,0.5017601,0.597832441329956,False
+326,what are the restrictions to top-offs?,oos,verify_top_up,0.5807869,0.597832441329956,False
+327,are the top-ups limited?,oos,automatic_top_up,0.5817393,0.597832441329956,False
+328,what is the top up limit,oos,automatic_top_up,0.52668065,0.597832441329956,False
+329,i need to find out what is the limit for top-ups.,oos,disposable_card_limits,0.5156621,0.597832441329956,False
+330,do you have a limit to top ups?,oos,automatic_top_up,0.52853775,0.597832441329956,False
+331,what is maximum top up?,oos,automatic_top_up,0.52733254,0.597832441329956,False
+332,how can i tell what the limit is to top-ups?,oos,disposable_card_limits,0.55739343,0.597832441329956,False
+333,is there a limit to top-up amounts?,oos,disposable_card_limits,0.5482377,0.597832441329956,False
+334,is there any limit to the amount i can add to a card at a time?,oos,disposable_card_limits,0.6615976,0.597832441329956,True
+335,i want to know if there is a maximum i can top up.,oos,disposable_card_limits,0.4626515,0.597832441329956,False
+336,what is the limit to a top-up?,oos,automatic_top_up,0.6027428,0.597832441329956,True
+337,tell me if there are any top-up limits?,oos,disposable_card_limits,0.50831926,0.597832441329956,False
+338,how can i top-up my limit?,oos,disposable_card_limits,0.5155723,0.597832441329956,False
+339,is there a limit to top-ups?,oos,automatic_top_up,0.5634195,0.597832441329956,False
+340,can i top-up as much as i want?,oos,pending_top_up,0.584984,0.597832441329956,False
+341,can you tell me the limits for top ups?,oos,disposable_card_limits,0.5130129,0.597832441329956,False
+342,when i top up what are the amoutn limits.,oos,pending_top_up,0.5944259,0.597832441329956,False
+343,is there a limit on top-ups?,oos,automatic_top_up,0.560101,0.597832441329956,False
+344,what is the top-ups limit?,oos,disposable_card_limits,0.52669585,0.597832441329956,False
+345,are there limits to top-ups?,oos,disposable_card_limits,0.5665051,0.597832441329956,False
+346,is there a maximum amount of top-ups?,oos,disposable_card_limits,0.53172976,0.597832441329956,False
+347,do you have a top-up limit?,oos,automatic_top_up,0.56743896,0.597832441329956,False
+348,what's the top up limit?,oos,disposable_card_limits,0.5062913,0.597832441329956,False
+349,what is the limit to top-up?,oos,automatic_top_up,0.6008131,0.597832441329956,True
+350,how much can i top-up to my card at a time?,oos,disposable_card_limits,0.5898983,0.597832441329956,False
+351,how much can i top up?,oos,supported_cards_and_currencies,0.52298015,0.597832441329956,False
+352,what is the most i can top up?,oos,pending_top_up,0.56034964,0.597832441329956,False
+353,is there a limit to how high i can top-up?,oos,wrong_amount_of_cash_received,0.54924047,0.597832441329956,False
+354,is there an amount limit to my top-up?,oos,pending_top_up,0.5830624,0.597832441329956,False
+355,is there a limit for top-ups?,oos,automatic_top_up,0.5416845,0.597832441329956,False
+356,is there a maximum i can top up?,oos,wrong_amount_of_cash_received,0.5056088,0.597832441329956,False
+357,how can i tell if there is a top-up limit?,oos,automatic_top_up,0.5734774,0.597832441329956,False
+358,do you have any restrictions to my top-up?,oos,top_up_failed,0.6491097,0.597832441329956,True
+359,as for limits are top ups included?,oos,disposable_card_limits,0.5268731,0.597832441329956,False
+360,which cards and currencies do you support?,oos,supported_cards_and_currencies,0.89126533,0.597832441329956,True
+361,where can i obtain my virtual card?,oos,order_physical_card,0.45607263,0.597832441329956,False
+362,how do you get a virtual card?,oos,visa_or_mastercard,0.4251623,0.597832441329956,False
+363,where can i find a virtual card?,oos,visa_or_mastercard,0.41931728,0.597832441329956,False
+364,is there an option to have a virtual card?,oos,visa_or_mastercard,0.42409292,0.597832441329956,False
+365,if i don't want a physical card can i get a virtual version?,oos,visa_or_mastercard,0.5091152,0.597832441329956,False
+366,i requested a virtual card but it is not showing up. why?,oos,wrong_exchange_rate_for_cash_withdrawal,0.23428676,0.597832441329956,False
+367,can you tell me how to order a virtual card?,oos,visa_or_mastercard,0.45672607,0.597832441329956,False
+368,where is the virtual card?,oos,card_linking,0.31675184,0.597832441329956,False
+369,what is the virtual card,oos,visa_or_mastercard,0.3358957,0.597832441329956,False
+370,how do i get a virtual card?,oos,visa_or_mastercard,0.42541662,0.597832441329956,False
+371,where do i order a virtual card from?,oos,order_physical_card,0.50004214,0.597832441329956,False
+372,why did i not get a virtual card yet?,oos,wrong_exchange_rate_for_cash_withdrawal,0.19560726,0.597832441329956,False
+373,how can i order virtual cards?,oos,order_physical_card,0.6132952,0.597832441329956,True
+374,can you tell me where i can order a virtual card?,oos,order_physical_card,0.4652762,0.597832441329956,False
+375,is it possible for me to get a virtual card?,oos,visa_or_mastercard,0.42642748,0.597832441329956,False
+376,is this where i order a virtual card?,oos,visa_or_mastercard,0.4549399,0.597832441329956,False
+377,what are the steps to getting a virtual card?,oos,visa_or_mastercard,0.40161324,0.597832441329956,False
+378,help me obtain a virtual card,oos,visa_or_mastercard,0.3968039,0.597832441329956,False
+379,where is the virtual card located?,oos,order_physical_card,0.32563204,0.597832441329956,False
+380,where can i order a virtual card?,oos,order_physical_card,0.47896537,0.597832441329956,False
+381,where do i obtain my virtual card?,oos,order_physical_card,0.45894524,0.597832441329956,False
+382,i want a virtual card!,oos,visa_or_mastercard,0.44977787,0.597832441329956,False
+383,i want one of those virtual cards!,oos,getting_spare_card,0.5343584,0.597832441329956,False
+384,are virtual cards available to get?,oos,visa_or_mastercard,0.49951807,0.597832441329956,False
+385,can you help me sign up for a virtual card?,oos,visa_or_mastercard,0.41352943,0.597832441329956,False
+386,can i get a copy of the card by email?,oos,order_physical_card,0.7552222,0.597832441329956,True
+387,where do i find the virtual card?,oos,order_physical_card,0.43987203,0.597832441329956,False
+388,why do i not have a virtual card,oos,wrong_exchange_rate_for_cash_withdrawal,0.27500302,0.597832441329956,False
+389,how do i order a virtual card?,oos,order_physical_card,0.47323132,0.597832441329956,False
+390,"i thought i was going to get a virtual card but i haven't received it yet, how can we resolve this?",oos,card_linking,0.28155357,0.597832441329956,False
+391,please help me get a virtual card.,oos,visa_or_mastercard,0.3934899,0.597832441329956,False
+392,can i order a virtual card?,oos,visa_or_mastercard,0.47357234,0.597832441329956,False
+393,where can i go to get a virtual card?,oos,visa_or_mastercard,0.4241646,0.597832441329956,False
+394,where are the virtual cards located?,oos,order_physical_card,0.48985103,0.597832441329956,False
+395,i would like a virtual card- where can i purchase one?,oos,visa_or_mastercard,0.45506102,0.597832441329956,False
+396,when should i receive my virtual card?,oos,card_arrival,0.35165825,0.597832441329956,False
+397,i need to reorder my virtual card!,oos,card_linking,0.42705697,0.597832441329956,False
+398,where can i get a virtual card?,oos,visa_or_mastercard,0.42655453,0.597832441329956,False
+399,is there a way to obtain a virtual card?,oos,visa_or_mastercard,0.4088117,0.597832441329956,False
+400,can i have one of the virtual cards?,oos,visa_or_mastercard,0.52583027,0.597832441329956,False
+401,will my card be accepted all over the world?,oos,country_support,0.7547588,0.597832441329956,True
+402,who accepts this card?,oos,supported_cards_and_currencies,0.6316879,0.597832441329956,True
+403,can i use my card for payment all over the world?,oos,country_support,0.75557375,0.597832441329956,True
+404,it will be fine to use at any establishment that accepts mastercard.,oos,visa_or_mastercard,0.81852293,0.597832441329956,True
+405,where can the card be used?,oos,order_physical_card,0.7954436,0.597832441329956,True
+406,can my card be used everywhere?,oos,order_physical_card,0.57706153,0.597832441329956,False
+407,are there any limits on where i can use my card?,oos,disposable_card_limits,0.65065634,0.597832441329956,True
+408,what stores can i sue my card?,oos,request_refund,0.52850026,0.597832441329956,False
+409,can i use my card anywhere i want?,oos,order_physical_card,0.6826835,0.597832441329956,True
+410,is there anywhere my card will not be accepted?,oos,activate_my_card,0.37497514,0.597832441329956,False
+411,what are the rules to where i can use my card?,oos,order_physical_card,0.5676836,0.597832441329956,False
+412,do you know where my card will be accepted?,oos,order_physical_card,0.5778239,0.597832441329956,False
+413,what places can i use my card?,oos,order_physical_card,0.72584534,0.597832441329956,True
+414,is my card accepted everywhere?,oos,supported_cards_and_currencies,0.56552505,0.597832441329956,False
+415,what places will accept my card for payment?,oos,supported_cards_and_currencies,0.6578195,0.597832441329956,True
+416,does this card work everywhere?,oos,country_support,0.49694616,0.597832441329956,False
+417,,oos,change_pin,0.15279041,0.597832441329956,False
+418,,oos,change_pin,0.15279041,0.597832441329956,False
+419,what businesses accept this card?,oos,supported_cards_and_currencies,0.7466462,0.597832441329956,True
+420,where can i use my card?,oos,order_physical_card,0.7567014,0.597832441329956,True
+421,which outlets accept my card?,oos,visa_or_mastercard,0.5698931,0.597832441329956,False
+422,"i am traveling to germany, will i be able to use my card there?",oos,country_support,0.77418995,0.597832441329956,True
+423,what stores will take my credit card as payment?,oos,supported_cards_and_currencies,0.5979008,0.597832441329956,True
+424,is there any place i cannot use my card?,oos,declined_card_payment,0.44784155,0.597832441329956,False
+425,will i be able to use my card anywhere?,oos,country_support,0.6005357,0.597832441329956,True
+426,is my card usable anywhere?,oos,order_physical_card,0.7507274,0.597832441329956,True
+427,is it acceptable to use my card anywhere?,oos,country_support,0.53243065,0.597832441329956,False
+428,can i use my card everywhere?,oos,order_physical_card,0.5533931,0.597832441329956,False
+429,where is my card accepted?,oos,order_physical_card,0.5346389,0.597832441329956,False
+430,where can i pay with my debit or credit card?,oos,direct_debit_payment_not_recognised,0.5623034,0.597832441329956,False
+431,where should my card work?,oos,order_physical_card,0.6524119,0.597832441329956,True
+432,areas card is accpeted,oos,card_arrival,0.41306582,0.597832441329956,False
+433,places i can use the card,oos,order_physical_card,0.79529977,0.597832441329956,True
+434,can i make online purchases with my card?,oos,order_physical_card,0.70644325,0.597832441329956,True
+435,does every place of business accept this card?,oos,supported_cards_and_currencies,0.7201773,0.597832441329956,True
+436,what places will accept my card?,oos,supported_cards_and_currencies,0.7161361,0.597832441329956,True
+437,can i use my card anywere?,oos,order_physical_card,0.63100636,0.597832441329956,True
+438,will any business take this card?,oos,order_physical_card,0.7846694,0.597832441329956,True
+439,will filling stations accept my card?,oos,supported_cards_and_currencies,0.48667428,0.597832441329956,False
+440,do i have to verify my identity?,oos,why_verify_identity,0.97139776,0.597832441329956,True
+441,why do you need to know so much about me,oos,why_verify_identity,0.69413674,0.597832441329956,True
+442,why did i need to verfiy my identity?,oos,why_verify_identity,0.89769745,0.597832441329956,True
+443,i cannot verify my identity,oos,why_verify_identity,0.93724066,0.597832441329956,True
+444,i do not have what is required to prove my identity,oos,why_verify_identity,0.9380859,0.597832441329956,True
+445,why doesn't the app believe i am who i say i am?,oos,why_verify_identity,0.44159946,0.597832441329956,False
+446,i am having trouble verifying my identity.,oos,why_verify_identity,0.95337296,0.597832441329956,True
+447,what do i do if my verification failed,oos,why_verify_identity,0.49698758,0.597832441329956,False
+448,it is impossible to verify my identity,oos,why_verify_identity,0.8973698,0.597832441329956,True
+449,the app doesn't know it's me.,oos,lost_or_stolen_phone,0.53826296,0.597832441329956,False
+450,i'm having trouble verifying my id.,oos,why_verify_identity,0.892702,0.597832441329956,True
+451,app does not recognize me,oos,lost_or_stolen_phone,0.50014836,0.597832441329956,False
+452,help my verify my id.,oos,why_verify_identity,0.89892685,0.597832441329956,True
+453,the app failed to verify my identity.,oos,why_verify_identity,0.6559055,0.597832441329956,True
+454,i can't verify my id.,oos,why_verify_identity,0.8821915,0.597832441329956,True
+455,i can't prove my identity.,oos,why_verify_identity,0.8813739,0.597832441329956,True
+456,i am not being recognized by the app.,oos,lost_or_stolen_phone,0.60794324,0.597832441329956,True
+457,why isn't my id being verified?,oos,why_verify_identity,0.8287416,0.597832441329956,True
+458,the app will not let me into my account.,oos,beneficiary_not_allowed,0.48629248,0.597832441329956,False
+459,i am having trouble proving my identity.,oos,why_verify_identity,0.8136902,0.597832441329956,True
+460,i cannot prove my own identity.,oos,why_verify_identity,0.89256954,0.597832441329956,True
+461,my id won't be verified!,oos,why_verify_identity,0.8639856,0.597832441329956,True
+462,i can not get the app to know it is me.,oos,lost_or_stolen_phone,0.5453579,0.597832441329956,False
+463,i can't verify my identity.,oos,why_verify_identity,0.9415029,0.597832441329956,True
+464,the app doesn't recognize me.,oos,lost_or_stolen_phone,0.569343,0.597832441329956,False
+465,i am having difficulties to verify my identity.,oos,why_verify_identity,0.947582,0.597832441329956,True
+466,the app doesn't believe that i am me,oos,cash_withdrawal_not_recognised,0.44170597,0.597832441329956,False
+467,what's with not verifying my id?,oos,why_verify_identity,0.8997398,0.597832441329956,True
+468,what do i need to verify my id?,oos,why_verify_identity,0.9327438,0.597832441329956,True
+469,"i tried verifying my id, but it won't let me.",oos,why_verify_identity,0.78894573,0.597832441329956,True
+470,how do i show this stupid system that this is really my identity?,oos,why_verify_identity,0.78688455,0.597832441329956,True
+471,i am experiencing difficulty providing my identity.,oos,why_verify_identity,0.8531435,0.597832441329956,True
+472,i a having trouble proving my identity,oos,why_verify_identity,0.79667723,0.597832441329956,True
+473,how long will it take for my id to verify?,oos,why_verify_identity,0.8457315,0.597832441329956,True
+474,why am i not able to verify my id?,oos,why_verify_identity,0.8609594,0.597832441329956,True
+475,it doesn't let me verify my identity.,oos,why_verify_identity,0.88710606,0.597832441329956,True
+476,app doesnt think its me,oos,lost_or_stolen_phone,0.4951182,0.597832441329956,False
+477,why am i having trouble verifying my id?,oos,why_verify_identity,0.8824365,0.597832441329956,True
+478,i am having issues with identity verification,oos,why_verify_identity,0.92890215,0.597832441329956,True
+479,the app won't let me log in as myself.,oos,lost_or_stolen_phone,0.48432955,0.597832441329956,False
+480,why can't i verify my identity?,oos,why_verify_identity,0.9177404,0.597832441329956,True
+481,why can't i verify my id?,oos,why_verify_identity,0.85185575,0.597832441329956,True
+482,for some reason i am having a problem with verifying my identity.,oos,why_verify_identity,0.92171204,0.597832441329956,True
+483,what do i do with my card pin?,oos,change_pin,0.7750443,0.597832441329956,True
+484,is the pin delivered separately?,oos,change_pin,0.61851186,0.597832441329956,True
+485,i do not have my pin,oos,change_pin,0.780465,0.597832441329956,True
+486,are pin separately?,oos,change_pin,0.70266145,0.597832441329956,True
+487,i cannot seem to find my pin. where is it?,oos,change_pin,0.7490242,0.597832441329956,True
+488,how do i set-up my pin for the new card?,oos,change_pin,0.7932571,0.597832441329956,True
+489,how do i find my card pin?,oos,change_pin,0.6681121,0.597832441329956,True
+490,is my card pin saved in the app,oos,change_pin,0.6147307,0.597832441329956,True
+491,i don't know where to look to find my pin.,oos,change_pin,0.7858695,0.597832441329956,True
+492,where in the app can i find out about my new pin,oos,change_pin,0.85912824,0.597832441329956,True
+493,where in the app can i find my pin?,oos,change_pin,0.7711722,0.597832441329956,True
+494,i just got my new card but am not sure how to check its pin.,oos,change_pin,0.53320485,0.597832441329956,False
+495,do i need a pin,oos,change_pin,0.65512764,0.597832441329956,True
+496,"if i need a pin for my card, where is it located?",oos,change_pin,0.6673949,0.597832441329956,True
+497,what is my card pin,oos,change_pin,0.6134149,0.597832441329956,True
+498,and what about the card's pin?,oos,change_pin,0.5849024,0.597832441329956,False
+499,about this card pin?,oos,change_pin,0.6025613,0.597832441329956,True
+500,i received my card but not my pin.,oos,change_pin,0.6256035,0.597832441329956,True
+501,why can't i see my pin?,oos,change_pin,0.68903387,0.597832441329956,True
+502,what is the process for setting up a pin,oos,change_pin,0.7552289,0.597832441329956,True
+503,does my pin come with my card?,oos,change_pin,0.6084095,0.597832441329956,True
+504,where can i find the card pin?,oos,change_pin,0.6020019,0.597832441329956,True
+505,why isn't my pin available yet?,oos,change_pin,0.64868563,0.597832441329956,True
+506,is my pin located on my account somewhere?,oos,change_pin,0.71548146,0.597832441329956,True
+507,"please help in finding my card pin, thank you!",oos,change_pin,0.6967261,0.597832441329956,True
+508,where is my pin number located?,oos,change_pin,0.7456295,0.597832441329956,True
+509,i still don't have my pin.,oos,change_pin,0.7538328,0.597832441329956,True
+510,so what about the card pin?,oos,change_pin,0.58215564,0.597832441329956,False
+511,i cannot locate the card pin.,oos,change_pin,0.5476258,0.597832441329956,False
+512,i need my pin,oos,change_pin,0.77388334,0.597832441329956,True
+513,where can i find my pin?,oos,change_pin,0.78422594,0.597832441329956,True
+514,when do i receive my pin,oos,change_pin,0.61609375,0.597832441329956,True
+515,help me find my card pin!,oos,change_pin,0.691399,0.597832441329956,True
+516,is pin delivered separately?,oos,change_pin,0.6520688,0.597832441329956,True
+517,i can not find my card pin.,oos,change_pin,0.6335749,0.597832441329956,True
+518,what do i need to do for a pin?,oos,change_pin,0.8000971,0.597832441329956,True
+519,why can't i find my pin?,oos,change_pin,0.7285336,0.597832441329956,True
+520,can you let me know if visa is among the card scheme assignments?,oos,visa_or_mastercard,0.8143049,0.597832441329956,True
+521,do you use mastercard or visa?,oos,visa_or_mastercard,0.9427084,0.597832441329956,True
+522,is it possible to get a visa here?,oos,visa_or_mastercard,0.7781256,0.597832441329956,True
+523,how can i top up my account with a card?,oos,supported_cards_and_currencies,0.63226104,0.597832441329956,True
+524,where is my money i was using my card and it disappeared,oos,cash_withdrawal_not_recognised,0.54033047,0.597832441329956,False
+525,how can i top up by card?,oos,supported_cards_and_currencies,0.58956957,0.597832441329956,False
+526,what is the process for using my credit card to transfer money?,oos,supported_cards_and_currencies,0.4657295,0.597832441329956,False
+527,how do i top up my card using your app? i'm new to this.,oos,apple_pay_or_google_pay,0.5521978,0.597832441329956,False
+528,can friends add to my account,oos,automatic_top_up,0.34677717,0.597832441329956,False
+529,can i top up using my car?,oos,top_up_failed,0.5163629,0.597832441329956,False
+530,why can't i see my topup in my wallet anymore?,oos,top_up_reverted,0.8395288,0.597832441329956,True
+531,use credit card to transfer money,oos,supported_cards_and_currencies,0.57988596,0.597832441329956,False
+532,how do my friends top up my account,oos,pending_top_up,0.5315144,0.597832441329956,False
+533,"i followed the instructions to transfer money using my card, but then the money disappeared and i don't know what happened.",oos,balance_not_updated_after_bank_transfer,0.4681031,0.597832441329956,False
+534,where's the money that got charged to my card? it's not showing up in my account balance,oos,card_payment_not_recognised,0.55485,0.597832441329956,False
+535,how can i top up?,oos,top_up_failed,0.71123475,0.597832441329956,True
+536,"i am missing some funds from my account - i tried to transfer them using my credit card number, and it disappeared.",oos,balance_not_updated_after_bank_transfer,0.5976327,0.597832441329956,False
+537,i have friends that would like to top-up my account is that possible?,oos,top_up_failed,0.57155716,0.597832441329956,False
+538,how do i transfer money using a credit card?,oos,supported_cards_and_currencies,0.5645338,0.597832441329956,False
+539,can i give my friends access to my account so they can top it up for me?,oos,supported_cards_and_currencies,0.5086259,0.597832441329956,False
+540,"i did a top-up, but i'm not seeing it in my wallet yet.",oos,pending_top_up,0.78180075,0.597832441329956,True
+541,"i know i entered the right info, but my top up isn't in my balance",oos,top_up_reverted,0.7925917,0.597832441329956,True
+542,will my friend be able to top off my account?,oos,pending_top_up,0.5401713,0.597832441329956,False
+543,is there a way to transfer funds directly from my card?,oos,card_linking,0.41248906,0.597832441329956,False
+544,why isn't my top up showing on my wallet?,oos,top_up_reverted,0.760146,0.597832441329956,True
+545,"i tried to top up using my card, but now the money just disappeared!",oos,top_up_reverted,0.84196806,0.597832441329956,True
+546,help me transfer money to my credit card.,oos,supported_cards_and_currencies,0.48786438,0.597832441329956,False
+547,i tried to use my card to top up but all of the money has disappeared.,oos,top_up_reverted,0.84262997,0.597832441329956,True
+548,is it possible to use my credit card to transfer money?,oos,supported_cards_and_currencies,0.53184783,0.597832441329956,False
+549,how can someone add money to my account?,oos,supported_cards_and_currencies,0.45777196,0.597832441329956,False
+550,cannot access my top up.,oos,top_up_failed,0.8988987,0.597832441329956,True
+551,are my friends able to add funds to my account?,oos,supported_cards_and_currencies,0.45788836,0.597832441329956,False
+552,can i transfer money to my credit card?,oos,supported_cards_and_currencies,0.55056375,0.597832441329956,False
+553,who else can top up my account,oos,supported_cards_and_currencies,0.56720775,0.597832441329956,False
+554,why is my money gone right when i attempted to top up,oos,top_up_failed,0.8960339,0.597832441329956,True
+555,how do i transfer money using my credit card?,oos,supported_cards_and_currencies,0.52859473,0.597832441329956,False
+556,my friends want to top up my account,oos,supported_cards_and_currencies,0.54220474,0.597832441329956,False
+557,who can top up my accounts?,oos,supported_cards_and_currencies,0.61112607,0.597832441329956,True
+558,show me how to top up with my card,oos,top_up_failed,0.6947823,0.597832441329956,True
+559,i topped up my card but the money disappeared.,oos,top_up_reverted,0.8499043,0.597832441329956,True
+560,what are the limits to using disposable virtual cards?,oos,disposable_card_limits,0.9347533,0.597832441329956,True
+561,how many transactions can i do with one disposable card?,oos,disposable_card_limits,0.94472414,0.597832441329956,True
+562,how many times can i use the disposable virtual card i have?,oos,disposable_card_limits,0.8564075,0.597832441329956,True
+563,i think someone is using my card to make transactions i don't remember.,oos,card_payment_not_recognised,0.6019458,0.597832441329956,True
+564,someone is using my account,oos,cash_withdrawal_not_recognised,0.49542075,0.597832441329956,False
+565,someone i don't know has used my card without permission.,oos,lost_or_stolen_phone,0.5332645,0.597832441329956,False
+566,my card was used without my permission.,oos,beneficiary_not_allowed,0.38600153,0.597832441329956,False
+567,can i freeze my card right now?,oos,card_linking,0.37376583,0.597832441329956,False
+568,freeze my account it's been hacked.,oos,cash_withdrawal_not_recognised,0.4877118,0.597832441329956,False
+569,"there are transactions i didn't make, someone else must have used my card.",oos,card_payment_not_recognised,0.6724848,0.597832441329956,True
+570,can you freeze my card because someone used it while i was out of town. i did not make these purchases.,oos,card_payment_not_recognised,0.48410583,0.597832441329956,False
+571,someone is using my account to do online shopping! please freeze it asap,oos,card_payment_not_recognised,0.3832355,0.597832441329956,False
+572,someone else may be using my card.  there are transactions i don't recognize.,oos,card_payment_not_recognised,0.66914403,0.597832441329956,True
+573,what do i do to stop unauthorized transactions on my card? i was never in the place from which the transactions on my bill were made and i never made them. please help!,oos,direct_debit_payment_not_recognised,0.55797976,0.597832441329956,False
+574,what do i do if i think my card was improperly used?,oos,declined_card_payment,0.4746049,0.597832441329956,False
+575,how can i stop fraud on my account right now?,oos,request_refund,0.411283,0.597832441329956,False
+576,"i think my identity has been stolen, can you check on unauthorized charges?",oos,why_verify_identity,0.57270974,0.597832441329956,False
+577,i think someone else is using my card.  there are transactions i didn't make.,oos,cash_withdrawal_not_recognised,0.6586243,0.597832441329956,True
+578,"i don't recognize some of the transactions on my card, i think someone must have gotten my card info and used it.",oos,card_payment_not_recognised,0.6912198,0.597832441329956,True
+579,can i use app to freeze account and dispute fraud?,oos,direct_debit_payment_not_recognised,0.45694137,0.597832441329956,False
+580,my card is being used online to make a bunch of purchases! someone else is using it fraudulently. can you help me freeze it?,oos,card_payment_not_recognised,0.6313257,0.597832441329956,True
+581,"someone has my card number, freeze my account.",oos,cash_withdrawal_not_recognised,0.44581258,0.597832441329956,False
+582,"i see random purchases to my account, was it hacked?",oos,card_payment_not_recognised,0.67897046,0.597832441329956,True
+583,it seems someone used my card! there are a few transactions from a small town in the middle of nowhere that i definitely have not made! please prevent them from using it immediately!,oos,cash_withdrawal_not_recognised,0.5836425,0.597832441329956,False
+584,how do i freeze my card using the app?,oos,card_linking,0.5022518,0.597832441329956,False
+585,my card has been compromised,oos,cash_withdrawal_not_recognised,0.4829551,0.597832441329956,False
+586,what should i do if i think that someone else may be using my card.,oos,cash_withdrawal_not_recognised,0.49187416,0.597832441329956,False
+587,"the transactions showing up are strange, i think my card was used without me knowing.",oos,card_payment_not_recognised,0.66672385,0.597832441329956,True
+588,how do i freeze my account?,oos,cancel_transfer,0.3227986,0.597832441329956,False
+589,"i'm not certain, but someone may be using my card.",oos,card_payment_not_recognised,0.6099215,0.597832441329956,True
+590,how do i freeze my card? i think someone is using it to make a bunch of online transactions.,oos,card_payment_not_recognised,0.36468706,0.597832441329956,False
+591,i think someone got my card details and used it because there are transactions i don't recognize. what do i do now?,oos,card_payment_not_recognised,0.61594313,0.597832441329956,True
+592,someone else used my card!,oos,cash_withdrawal_not_recognised,0.49862576,0.597832441329956,False
+593,i believe someone is using my card without my agreement!,oos,card_payment_not_recognised,0.5657857,0.597832441329956,False
+594,"if i feel someone has my card information, can i get a new card?",oos,card_arrival,0.7032201,0.597832441329956,True
+595,"there are a few transaction that i don't recognize, i think someone managed to get my card details and use it.",oos,card_payment_not_recognised,0.7137039,0.597832441329956,True
+596,i think someone has access to my card numbers that shouldn't.,oos,why_verify_identity,0.5540586,0.597832441329956,False
+597,i think my child used my card while i wasn't home.,oos,lost_or_stolen_phone,0.44907928,0.597832441329956,False
+598,what do i do if i think someone managed to get my card information?,oos,card_arrival,0.5653383,0.597832441329956,False
+599,i think someone copied the numbers on my card and is using them.,oos,card_payment_not_recognised,0.4448475,0.597832441329956,False
+600,what should i do if i think someone is using my card.,oos,card_payment_not_recognised,0.5356017,0.597832441329956,False
+601,can i use app to freeze my card and dispute fraud?,oos,direct_debit_payment_not_recognised,0.47079724,0.597832441329956,False
+602,"someone else is using my card, freeze it.",oos,cash_withdrawal_not_recognised,0.39389455,0.597832441329956,False
+603,do all atms take this card?,oos,declined_cash_withdrawal,0.42017663,0.597832441329956,False
+604,which atms accept this card?,oos,declined_cash_withdrawal,0.49985594,0.597832441329956,False
+605,where is the closest mastercard atm?,oos,visa_or_mastercard,0.5113582,0.597832441329956,False
+606,is there a list of atm machines?,oos,declined_cash_withdrawal,0.3569365,0.597832441329956,False
+607,are there any specific atms that this card can be used at?,oos,declined_cash_withdrawal,0.44746757,0.597832441329956,False
+608,how do i know which atms will accept this card?,oos,declined_cash_withdrawal,0.50853294,0.597832441329956,False
+609,which atm's accept my card?,oos,declined_cash_withdrawal,0.52740675,0.597832441329956,False
+610,is there any nearby atm's?,oos,declined_cash_withdrawal,0.4398691,0.597832441329956,False
+611,where are the locations of atms that accept this card?,oos,declined_cash_withdrawal,0.49007145,0.597832441329956,False
+612,which atms accept this placard ?,oos,change_pin,0.42724097,0.597832441329956,False
+613,help me locate the nearest atm.,oos,declined_cash_withdrawal,0.41187155,0.597832441329956,False
+614,what atms is the card okay to use at?,oos,declined_cash_withdrawal,0.5104003,0.597832441329956,False
+615,how can i find the nearest atm?,oos,declined_cash_withdrawal,0.4224013,0.597832441329956,False
+616,what kind of atm's can i use?,oos,declined_cash_withdrawal,0.46220517,0.597832441329956,False
+617,how can i withdraw money?,oos,declined_cash_withdrawal,0.6497418,0.597832441329956,True
+618,how many miles away is the atm?,oos,wrong_amount_of_cash_received,0.45187306,0.597832441329956,False
+619,from where can i withdraw?,oos,declined_cash_withdrawal,0.5169671,0.597832441329956,False
+620,which atm's will accept my card?,oos,declined_cash_withdrawal,0.5213194,0.597832441329956,False
+621,at what atms am i able to use the card?,oos,declined_cash_withdrawal,0.63635826,0.597832441329956,True
+622,can i use my card at any atms?,oos,declined_cash_withdrawal,0.5213836,0.597832441329956,False
+623,can i get cash with this card anywhere?,oos,order_physical_card,0.6213567,0.597832441329956,True
+624,,oos,change_pin,0.15279041,0.597832441329956,False
+625,which atms accept this card?,oos,declined_cash_withdrawal,0.49985594,0.597832441329956,False
+626,can someone please assist me with finding my nearest atm?,oos,declined_cash_withdrawal,0.43594027,0.597832441329956,False
+627,are there any atm machines near me?,oos,declined_cash_withdrawal,0.46792912,0.597832441329956,False
+628,where is the nearest bank machine?,oos,order_physical_card,0.27111903,0.597832441329956,False
+629,what type of atms accept this card?,oos,declined_cash_withdrawal,0.53069973,0.597832441329956,False
+630,where can i use this card at an atm?,oos,declined_cash_withdrawal,0.5051237,0.597832441329956,False
+631,"if i have this card, which atms can i go to?",oos,declined_cash_withdrawal,0.4373721,0.597832441329956,False
+632,what atms can i withdraw money from?,oos,declined_cash_withdrawal,0.5916367,0.597832441329956,False
+633,"i want to withdraw money, where can i go?",oos,declined_cash_withdrawal,0.58436096,0.597832441329956,False
+634,where can i withdrawal my money?,oos,cash_withdrawal_not_recognised,0.6526575,0.597832441329956,True
+635,what are the atms that will accept this card?,oos,declined_cash_withdrawal,0.50631464,0.597832441329956,False
+636,what atms will accept this type of card?,oos,declined_cash_withdrawal,0.51477104,0.597832441329956,False
+637,where can i find an atm to use this card?,oos,declined_cash_withdrawal,0.47884858,0.597832441329956,False
+638,at which atms can i use this card?,oos,declined_cash_withdrawal,0.48066276,0.597832441329956,False
+639,are there certain atms that i can use this card at?,oos,declined_cash_withdrawal,0.4627542,0.597832441329956,False
+640,someone has taken my money and i don't know who,oos,cash_withdrawal_not_recognised,0.5460871,0.597832441329956,False
+641,i was charged on my account that shouldn't be there.,oos,card_payment_fee_charged,0.63791215,0.597832441329956,True
+642,there's a direct debit i wish to dispute,oos,direct_debit_payment_not_recognised,0.9161794,0.597832441329956,True
+643,why was my account deducted from a seller when i didn't approve of it?,oos,declined_card_payment,0.4822199,0.597832441329956,False
+644,what do i do if i forget my passcode?  because i did.,oos,declined_cash_withdrawal,0.46957737,0.597832441329956,False
+645,i can't find my password,oos,declined_cash_withdrawal,0.43329984,0.597832441329956,False
+646,how do i retrieve my passcode?,oos,declined_cash_withdrawal,0.34928998,0.597832441329956,False
+647,my passcode doesn't seem to be working,oos,declined_cash_withdrawal,0.6200908,0.597832441329956,True
+648,i lost my password,oos,declined_cash_withdrawal,0.4554906,0.597832441329956,False
+649,my password isn't being accepted and i need to reset it.,oos,declined_cash_withdrawal,0.5166832,0.597832441329956,False
+650,something is wrong with my password.,oos,declined_cash_withdrawal,0.57391727,0.597832441329956,False
+651,something is wrong with my passcode,oos,declined_cash_withdrawal,0.63892674,0.597832441329956,True
+652,"how do i reset a forgotten passcode, please?",oos,declined_cash_withdrawal,0.44503468,0.597832441329956,False
+653,i can't recall my passcode and need to reset it.,oos,declined_cash_withdrawal,0.47168258,0.597832441329956,False
+654,can i be given a new passcode?,oos,declined_cash_withdrawal,0.44583216,0.597832441329956,False
+655,i do not know my passcode.,oos,declined_cash_withdrawal,0.5013064,0.597832441329956,False
+656,i don't remember my code to get into the app.,oos,card_linking,0.49263716,0.597832441329956,False
+657,i no longer have my passcode.,oos,declined_cash_withdrawal,0.49582252,0.597832441329956,False
+658,why won't my passcode work?,oos,declined_cash_withdrawal,0.6300319,0.597832441329956,True
+659,can i resent my passcode?,oos,change_pin,0.6039934,0.597832441329956,True
+660,i need to reset my passcode. how do i do it?,oos,declined_cash_withdrawal,0.5277631,0.597832441329956,False
+661,show me please how to reset my passcode.,oos,declined_cash_withdrawal,0.51019514,0.597832441329956,False
+662,help me reset the passcode.,oos,declined_cash_withdrawal,0.50460196,0.597832441329956,False
+663,i have forgotten my passcode to access my app,oos,declined_cash_withdrawal,0.49273777,0.597832441329956,False
+664,what should i do if the passcode doesn't work for me?,oos,declined_cash_withdrawal,0.6445758,0.597832441329956,True
+665,"i do not remember the code, what should i do?",oos,lost_or_stolen_phone,0.35709944,0.597832441329956,False
+666,where can i reset the passcode?,oos,declined_cash_withdrawal,0.492751,0.597832441329956,False
+667,i need help resetting my passcode to access my app.,oos,declined_cash_withdrawal,0.48870778,0.597832441329956,False
+668,what steps do i take to receive another passcode?,oos,getting_spare_card,0.36550176,0.597832441329956,False
+669,i forgot my password,oos,lost_or_stolen_phone,0.44275278,0.597832441329956,False
+670,i forgot my code to get into the app.,oos,card_linking,0.48532858,0.597832441329956,False
+671,i have forgotten my password.,oos,declined_cash_withdrawal,0.489501,0.597832441329956,False
+672,i forgot the code to access the app.,oos,card_linking,0.643306,0.597832441329956,True
+673,is there a way to reset my passcode?,oos,declined_cash_withdrawal,0.51947635,0.597832441329956,False
+674,can you help me reset my password?,oos,cancel_transfer,0.46865475,0.597832441329956,False
+675,can i reset my password?  i don't know what it is.,oos,cancel_transfer,0.39805853,0.597832441329956,False
+676,how do i reset the passcode?,oos,declined_cash_withdrawal,0.4965116,0.597832441329956,False
+677,what should i do if i forgot my passcode?,oos,declined_cash_withdrawal,0.4850409,0.597832441329956,False
+678,my passcode doesn't work,oos,declined_cash_withdrawal,0.6263788,0.597832441329956,True
+679,tell me how to reset the passcode.,oos,declined_cash_withdrawal,0.49412066,0.597832441329956,False
+680,i am still waiting for a money transfer to show,oos,pending_transfer,0.8528387,0.597832441329956,True
+681,my transfer hasn't gone through yet.,oos,pending_transfer,0.87908363,0.597832441329956,True
+682,i am confused as to why my transfer could still be pending.,oos,pending_transfer,0.9322015,0.597832441329956,True
+683,how long does it take for a money transfer to show?,oos,balance_not_updated_after_bank_transfer,0.854728,0.597832441329956,True
+684,can you remove my account please?,oos,edit_personal_details,0.64818275,0.597832441329956,True
+685,"i want to close an account but im not sure about setting up a new one in the future, what do you recommend",oos,cancel_transfer,0.538694,0.597832441329956,False
+686,my account needs to be deleted.,oos,edit_personal_details,0.6464125,0.597832441329956,True
+687,i would like to delete my account please.,oos,edit_personal_details,0.684157,0.597832441329956,True
+688,what steps do i need to take to close my account?,oos,cancel_transfer,0.52048457,0.597832441329956,False
+689,i'm tired of all the problems i've had. i want to quit this account!,oos,cash_withdrawal_not_recognised,0.43057132,0.597832441329956,False
+690,please delete my account right now!,oos,edit_personal_details,0.6372953,0.597832441329956,True
+691,i want to close my account,oos,cancel_transfer,0.5299461,0.597832441329956,False
+692,"unhappy with you, how to delete account",oos,cancel_transfer,0.6091749,0.597832441329956,True
+693,i would like to delete my account.,oos,edit_personal_details,0.6889746,0.597832441329956,True
+694,i am highly unsatisfied with this company and want to delete my account!,oos,cancel_transfer,0.6157973,0.597832441329956,True
+695,i don't like your company. delete my account.,oos,cancel_transfer,0.5677899,0.597832441329956,False
+696,i would like to close my account.,oos,cancel_transfer,0.5462955,0.597832441329956,False
+697,this company is terrible! can you delete my account?,oos,cancel_transfer,0.54302955,0.597832441329956,False
+698,"this company is bad, please delete my account.",oos,cancel_transfer,0.5418763,0.597832441329956,False
+699,"please delete my account, your services are not up to par.",oos,edit_personal_details,0.55668366,0.597832441329956,False
+700,i need your help in deleting my account.,oos,edit_personal_details,0.6759422,0.597832441329956,True
+701,"the service of this company sucks, i need to terminate my account.",oos,cancel_transfer,0.6284705,0.597832441329956,True
+702,delete this account!,oos,edit_personal_details,0.64815587,0.597832441329956,True
+703,how do i get rid of my account asap?,oos,cash_withdrawal_not_recognised,0.53154165,0.597832441329956,False
+704,"this company isn't good, i would like to delete my account.",oos,cancel_transfer,0.6222148,0.597832441329956,True
+705,can you delete my account please?,oos,edit_personal_details,0.6675223,0.597832441329956,True
+706,i am not satisfied with your company and would like to delete my accounts!,oos,edit_personal_details,0.65118575,0.597832441329956,True
+707,please delete my account. i am not happy with the service from your company.,oos,cancel_transfer,0.58450586,0.597832441329956,False
+708,please terminate my account.,oos,cancel_transfer,0.58617353,0.597832441329956,False
+709,i am sick of this damn company and want to close out my account.,oos,cancel_transfer,0.43315148,0.597832441329956,False
+710,please close my account. i am unsatisfied with your service.,oos,cancel_transfer,0.5844834,0.597832441329956,False
+711,please delete my account.,oos,edit_personal_details,0.6474852,0.597832441329956,True
+712,"your service is terrible,.  delete my account,",oos,cancel_transfer,0.5015504,0.597832441329956,False
+713,i want my account deleted!,oos,edit_personal_details,0.65903765,0.597832441329956,True
+714,i am extremely unhappy with this app and want to get rid of my account?,oos,cash_withdrawal_not_recognised,0.43476242,0.597832441329956,False
+715,how do i delete my account?,oos,edit_personal_details,0.6774768,0.597832441329956,True
+716,this company sucks! can you delete my account?,oos,cancel_transfer,0.54980254,0.597832441329956,False
+717,i wish to close my account. i do not like the service you provide.,oos,cancel_transfer,0.5177733,0.597832441329956,False
+718,can you help me get rid of my account?,oos,edit_personal_details,0.5237683,0.597832441329956,False
+719,"i don't find your services useful anymore, how do i delete my account?",oos,edit_personal_details,0.6119205,0.597832441329956,True
+720,"please delete my account, this company is not working for me!",oos,cancel_transfer,0.59414685,0.597832441329956,False
+721,i want to delete my account. i'm unhappy with the service you're providing.,oos,cancel_transfer,0.6291087,0.597832441329956,True
+722,can you tell me how to close my account?,oos,cancel_transfer,0.5468221,0.597832441329956,False
+723,this company sucks! can you terminate my account?,oos,cancel_transfer,0.58386755,0.597832441329956,False
+724,"what do i do if an atm ""stole"" my card?",oos,declined_cash_withdrawal,0.6230049,0.597832441329956,True
+725,how do i retrieve my card from the machine?,oos,card_linking,0.64246285,0.597832441329956,True
+726,i was retrieving money and my card wouldn't remove.,oos,cash_withdrawal_not_recognised,0.48860466,0.597832441329956,False
+727,what do i do since the machine swallowed my card. i need one.,oos,declined_cash_withdrawal,0.32203674,0.597832441329956,False
+728,how do i get my card back after the atm has pulled it in?,oos,declined_cash_withdrawal,0.5678757,0.597832441329956,False
+729,atm took my card,oos,declined_cash_withdrawal,0.67854524,0.597832441329956,True
+730,is there a way i can get my atm card back from the machine?,oos,declined_cash_withdrawal,0.5920021,0.597832441329956,False
+731,i think the atm ate my card.,oos,declined_cash_withdrawal,0.6424202,0.597832441329956,True
+732,the atm didn't give me the card back!,oos,declined_cash_withdrawal,0.7437825,0.597832441329956,True
+733,how can i get my card out of the damn atm?,oos,declined_cash_withdrawal,0.56570864,0.597832441329956,False
+734,the atm won't give my card back!,oos,declined_cash_withdrawal,0.8004149,0.597832441329956,True
+735,how can i get my card back out?,oos,card_linking,0.5064179,0.597832441329956,False
+736,the atm machine stole my card.,oos,declined_cash_withdrawal,0.65116286,0.597832441329956,True
+737,the atm at metro bank on high st. kensington swallowed my card. how do i get it back?,oos,declined_cash_withdrawal,0.5767822,0.597832441329956,False
+738,my atm got stuck and i'm not sure what to do.,oos,declined_cash_withdrawal,0.8079293,0.597832441329956,True
+739,the atm ate my card.,oos,declined_cash_withdrawal,0.6781075,0.597832441329956,True
+740,the atm won't give me my card back.,oos,declined_cash_withdrawal,0.79852474,0.597832441329956,True
+741,my card was confiscated by an atm. how do i get my card back?,oos,declined_cash_withdrawal,0.4702652,0.597832441329956,False
+742,what do i do if the atm ate my card?,oos,declined_cash_withdrawal,0.6865813,0.597832441329956,True
+743,atm still has my card,oos,pending_cash_withdrawal,0.59610915,0.597832441329956,False
+744,what do i do if an atm ate my card?,oos,declined_cash_withdrawal,0.66027045,0.597832441329956,True
+745,what happens if the atm doesn't give me back my card?,oos,declined_cash_withdrawal,0.71096325,0.597832441329956,True
+746,i can't pull my card out of the atm. help me.,oos,declined_cash_withdrawal,0.8645892,0.597832441329956,True
+747,i have a problem!  the atm stole my card!,oos,declined_cash_withdrawal,0.74729913,0.597832441329956,True
+748,why would an atm swallow my card?,oos,declined_cash_withdrawal,0.6753855,0.597832441329956,True
+749,my card was taken by the atm.,oos,declined_cash_withdrawal,0.6733193,0.597832441329956,True
+750,help!  the atm won't give me my card back.,oos,declined_cash_withdrawal,0.78357685,0.597832441329956,True
+751,the stupid machine just swallowed my card!! i need a new one asap,oos,declined_cash_withdrawal,0.31496108,0.597832441329956,False
+752,how do i retrieve a trapped card from a atm?,oos,declined_cash_withdrawal,0.4890694,0.597832441329956,False
+753,"my card is stuck in the atm, what can i do?",oos,declined_cash_withdrawal,0.7796965,0.597832441329956,True
+754,i was getting cash and can't get my card back.,oos,declined_cash_withdrawal,0.6446937,0.597832441329956,True
+755,"if my card is trapped in the atm, what do i do?",oos,declined_cash_withdrawal,0.66523004,0.597832441329956,True
+756,my card has been swallowed by an atm,oos,declined_cash_withdrawal,0.6491946,0.597832441329956,True
+757,i was taking out funds and was unable to regain my card.,oos,declined_cash_withdrawal,0.46517205,0.597832441329956,False
+758,what should i do with my atm that got stuck?,oos,declined_cash_withdrawal,0.77519286,0.597832441329956,True
+759,the atm at metro bank on high st. kensington didn't return my card. what should i do now that the bank is closed?,oos,declined_cash_withdrawal,0.60287046,0.597832441329956,True
+760,there is more than one of the same transaction on my account.,oos,transaction_charged_twice,0.75206447,0.597832441329956,True
+761,i have a duplicate payment showing,oos,transaction_charged_twice,0.82194984,0.597832441329956,True
+762,i made a payment that got charged twice instead of once.,oos,transaction_charged_twice,0.9428211,0.597832441329956,True
+763,what are my remedies if i think i was charged twice for the same expense?,oos,transaction_charged_twice,0.88381237,0.597832441329956,True
+764,can i verify the source of my funds?,oos,why_verify_identity,0.60484385,0.597832441329956,True
+765,i want information about the source of funds.,oos,transfer_timing,0.37023062,0.597832441329956,False
+766,where are my funds being sourced from?,oos,transfer_timing,0.45717067,0.597832441329956,False
+767,i would like to verify the source of my money,oos,verify_top_up,0.61610675,0.597832441329956,True
+768,where to funds come from,oos,transfer_timing,0.40136987,0.597832441329956,False
+769,what is the source of my funds.,oos,transfer_timing,0.38288572,0.597832441329956,False
+770,i need to verify my source of funds,oos,verify_top_up,0.6122048,0.597832441329956,True
+771,i would like to see the source of my money.,oos,transfer_timing,0.35765907,0.597832441329956,False
+772,why do you need all this information about my source of funds?,oos,transfer_timing,0.52532214,0.597832441329956,False
+773,how can i check the source of funds?,oos,transfer_timing,0.38398322,0.597832441329956,False
+774,how can i tell where my funds came from?,oos,transfer_timing,0.4490226,0.597832441329956,False
+775,what is the source of my available funds?,oos,transfer_timing,0.42749995,0.597832441329956,False
+776,can i find the origination of my funds?,oos,transfer_timing,0.41393653,0.597832441329956,False
+777,my source of funds need verified.,oos,verify_top_up,0.6513361,0.597832441329956,True
+778,what information do you need to verify my source of funds?,oos,why_verify_identity,0.6554712,0.597832441329956,True
+779,i need the source of my funds verified. how do i do this?,oos,verify_top_up,0.6614227,0.597832441329956,True
+780,i need my funds verified.,oos,why_verify_identity,0.67085564,0.597832441329956,True
+781,help me check where the funds came from.,oos,transfer_timing,0.44483638,0.597832441329956,False
+782,i want to know where the funds come from.,oos,transfer_timing,0.42943347,0.597832441329956,False
+783,what is the source of my money?,oos,cash_withdrawal_not_recognised,0.3939783,0.597832441329956,False
+784,where can i find the source of my available money?,oos,transfer_timing,0.38651723,0.597832441329956,False
+785,how can i lookup where funds came from?,oos,transfer_timing,0.37530547,0.597832441329956,False
+786,can i see that history on my funds and where they came from?,oos,transfer_timing,0.45493156,0.597832441329956,False
+787,i have to verify the source of my funds,oos,why_verify_identity,0.6078861,0.597832441329956,True
+788,how can i view the source of my available funds?,oos,transfer_timing,0.44382647,0.597832441329956,False
+789,why does my money come from?,oos,balance_not_updated_after_bank_transfer,0.42779058,0.597832441329956,False
+790,i need to validate the source of my funds.,oos,verify_top_up,0.592978,0.597832441329956,False
+791,where are my funds coming from? i need to know.,oos,transfer_timing,0.55008644,0.597832441329956,False
+792,where has my available money come from?,oos,transfer_timing,0.47628736,0.597832441329956,False
+793,why do you need to know where my money is coming from?,oos,transfer_timing,0.49292618,0.597832441329956,False
+794,how can i see where my money comes from?,oos,transfer_timing,0.4787704,0.597832441329956,False
+795,how can i check the source for my funds?,oos,transfer_timing,0.40230092,0.597832441329956,False
+796,where can i see the source of my money?,oos,balance_not_updated_after_bank_transfer,0.4745744,0.597832441329956,False
+797,"what is source of my funds, need to verify",oos,why_verify_identity,0.6414964,0.597832441329956,True
+798,where do my funds come from?,oos,transfer_timing,0.4990354,0.597832441329956,False
+799,how can i check the source of my fund?,oos,card_payment_not_recognised,0.43190473,0.597832441329956,False
+800,i was charged for something i didn't expect,oos,card_payment_fee_charged,0.7354184,0.597832441329956,True
+801,"i purchased some makeup through a site in china, and i was under the impression that when i make transfers there is no fee.  why am i seeing this fee now?  i am not happy about this at all.",oos,transfer_fee_charged,0.7709358,0.597832441329956,True
+802,i got charged and extra fee when i transferred money so why was i charged?,oos,transfer_fee_charged,0.9663722,0.597832441329956,True
+803,can you explain the transfer fee to me?,oos,transfer_fee_charged,0.9611479,0.597832441329956,True
+804,will salary be received through this?,oos,transfer_timing,0.37228838,0.597832441329956,False
+805,how can i get paid in a different currency?,oos,fiat_currency_support,0.74614215,0.597832441329956,True
+806,can i receive my salary in a currency other than what it is deposited in?,oos,fiat_currency_support,0.70321846,0.597832441329956,True
+807,can i get my salary through this?,oos,supported_cards_and_currencies,0.4105234,0.597832441329956,False
+808,how can someone send me money?,oos,beneficiary_not_allowed,0.3740934,0.597832441329956,False
+809,is there a problem with receiving my salary in gbp?,oos,failed_transfer,0.44884264,0.597832441329956,False
+810,do i need to choose gbp to get my salary deposited properly?,oos,supported_cards_and_currencies,0.42018294,0.597832441329956,False
+811,"i get paid in gbp. should i configure this and if so, where?",oos,apple_pay_or_google_pay,0.59022325,0.597832441329956,False
+812,is it possible for me to get money out in a different currency?,oos,fiat_currency_support,0.81934595,0.597832441329956,True
+813,can i use this to receive my salary?,oos,supported_cards_and_currencies,0.49886507,0.597832441329956,False
+814,my salary is received in the form of gbp. do i need to do anything specific to configure this?,oos,supported_cards_and_currencies,0.41571152,0.597832441329956,False
+815,how do people send me money?,oos,verify_top_up,0.39467806,0.597832441329956,False
+816,is gbp a supported currency?,oos,exchange_via_app,0.75564736,0.597832441329956,True
+817,do i need to establish i am paid in gbp before a transfer?,oos,transfer_fee_charged,0.41241986,0.597832441329956,False
+818,"salary in gbp has been received, does it need to be configured elsewhere?",oos,apple_pay_or_google_pay,0.45854393,0.597832441329956,False
+819,how do i get my salary in the account?,oos,supported_cards_and_currencies,0.425582,0.597832441329956,False
+820,what are the ways for others to transfer me money?,oos,failed_transfer,0.47915423,0.597832441329956,False
+821,what different ways are there for someone to send me money?,oos,verify_top_up,0.41166034,0.597832441329956,False
+822,what do i need to do to transfer my paycheck to my account?,oos,transfer_timing,0.45033446,0.597832441329956,False
+823,how can my friend send me money?,oos,failed_transfer,0.41065782,0.597832441329956,False
+824,can i directly transfer my salary onto here?,oos,failed_transfer,0.42882925,0.597832441329956,False
+825,can this be used to receive my salary?,oos,supported_cards_and_currencies,0.4686801,0.597832441329956,False
+826,is it possible to deposit money in gbp?,oos,exchange_via_app,0.43896973,0.597832441329956,False
+827,i received my salary in gbp. how do i change this to my currency?,oos,exchange_via_app,0.70547986,0.597832441329956,True
+828,how can my friend transfer money to me?,oos,failed_transfer,0.54186755,0.597832441329956,False
+829,can my friends send me money?,oos,failed_transfer,0.32890078,0.597832441329956,False
+830,how do i deposit my paycheck to this account?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.58905643,0.597832441329956,False
+831,can i use this account to receive my salary?,oos,supported_cards_and_currencies,0.5469316,0.597832441329956,False
+832,can i deposit my salary to this account?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.39003897,0.597832441329956,False
+833,how do i get my salary through this account?,oos,supported_cards_and_currencies,0.45011938,0.597832441329956,False
+834,what if i need my salary in a different currency?,oos,fiat_currency_support,0.74863267,0.597832441329956,True
+835,i receive my salary in gbp. do i need to configure this somehwere?,oos,apple_pay_or_google_pay,0.4633168,0.597832441329956,False
+836,do you know if i can use this for my salary?,oos,supported_cards_and_currencies,0.4947083,0.597832441329956,False
+837,how do i get my paycheck through this?,oos,apple_pay_or_google_pay,0.42775688,0.597832441329956,False
+838,can i transfer my salary if it's in a different currency?,oos,fiat_currency_support,0.6663748,0.597832441329956,True
+839,can i get paid in a different currency?,oos,fiat_currency_support,0.77254117,0.597832441329956,True
+840,why didn't my transfer go through?,oos,failed_transfer,0.9154678,0.597832441329956,True
+841,i've attempted to do a very standard transfer and have tried 5 times at this point. can you tell me what the issue is? is the system down?,oos,failed_transfer,0.9217904,0.597832441329956,True
+842,can you provide a reason as to why my transfer did not work?,oos,failed_transfer,0.9637464,0.597832441329956,True
+843,i tried to transfer money and it did not work.,oos,failed_transfer,0.94291556,0.597832441329956,True
+844,can i do a bank transfer to put additional money in my account because i am out of money?,oos,transfer_fee_charged,0.39030796,0.597832441329956,False
+845,"i'm out of money, can i add money with my bank?",oos,automatic_top_up,0.4582447,0.597832441329956,False
+846,how do i go forth on transferring money into my account?,oos,verify_top_up,0.46990955,0.597832441329956,False
+847,"i don't understand how to top up my account, can you please explain the process?",oos,top_up_failed,0.6733156,0.597832441329956,True
+848,i don't understand the money transfer process.,oos,balance_not_updated_after_bank_transfer,0.494674,0.597832441329956,False
+849,"i need to transfer money into my account, how do i go about doing this?",oos,verify_top_up,0.41750103,0.597832441329956,False
+850,what do i need to do to transfer money into my account?,oos,verify_top_up,0.42918772,0.597832441329956,False
+851,i don't know what to do. should i transfer funds. my account is out of money.,oos,failed_transfer,0.6730203,0.597832441329956,True
+852,can i add funds to the card directly from my bank account?,oos,supported_cards_and_currencies,0.5910958,0.597832441329956,False
+853,how does tranferring money into my account work?,oos,verify_top_up,0.3944626,0.597832441329956,False
+854,i need to know how to transfer money into my bank account. please help,oos,verify_top_up,0.38771552,0.597832441329956,False
+855,i would like to transfer some money from my other bank account into this one.,oos,verify_top_up,0.3460415,0.597832441329956,False
+856,"when i want to transfer money to my account, how can i do that?",oos,verify_top_up,0.428935,0.597832441329956,False
+857,i need to transfer funds into my account. how can i do this?,oos,verify_top_up,0.42291734,0.597832441329956,False
+858,what are the steps i follow to transfer money into my account?,oos,transfer_timing,0.44240206,0.597832441329956,False
+859,how can i transfer funds from my bank to my top up account?,oos,verify_top_up,0.59433854,0.597832441329956,False
+860,i want to top my account by using a bank transfer. how would that work?,oos,supported_cards_and_currencies,0.577876,0.597832441329956,False
+861,how to i transfer my funds into my account?,oos,verify_top_up,0.40800315,0.597832441329956,False
+862,how do i top up my card?,oos,top_up_failed,0.6465628,0.597832441329956,True
+863,how can i transfer money from an outside bank?,oos,beneficiary_not_allowed,0.46810025,0.597832441329956,False
+864,how can i fund my top-up account using my bank account?,oos,supported_cards_and_currencies,0.5831808,0.597832441329956,False
+865,what methods can i use to add money to my account?,oos,supported_cards_and_currencies,0.50853324,0.597832441329956,False
+866,"i would like to use the bank transfer feature, but i can't find it. can you please give me the details?",oos,balance_not_updated_after_bank_transfer,0.4141706,0.597832441329956,False
+867,how can i perform a dual money transferring from one account to another?,oos,beneficiary_not_allowed,0.42193282,0.597832441329956,False
+868,can you explain how to transfer money into my  account for me?,oos,verify_top_up,0.44457334,0.597832441329956,False
+869,"i need to bank account transfer from another account into this one, what is the easiest way that can be done, and what information do i need?",oos,verify_top_up,0.38514325,0.597832441329956,False
+870,how do i transfer money to my account?,oos,verify_top_up,0.38132742,0.597832441329956,False
+871,how do i send my account money through transfer?,oos,verify_top_up,0.47824526,0.597832441329956,False
+872,how do i do an international transfer?,oos,country_support,0.5288789,0.597832441329956,False
+873,are there ways to transfer money into my account?,oos,verify_top_up,0.39997914,0.597832441329956,False
+874,i want to transfer from accounts in order to top up. what are the steps necessary.,oos,verify_top_up,0.6151303,0.597832441329956,True
+875,how does a transfer work?,oos,failed_transfer,0.63079536,0.597832441329956,True
+876,"i would like use the bank transfer, but i don't understand the process, can you please explain, topping up?",oos,verify_top_up,0.390671,0.597832441329956,False
+877,i want to use bank transfer for topping up my account. how is it handled?,oos,verify_top_up,0.46249747,0.597832441329956,False
+878,i checked my account today and it said i was out of money. how do i transfer money into my account?,oos,cash_withdrawal_not_recognised,0.51759505,0.597832441329956,False
+879,how can i transfer money to my account?,oos,verify_top_up,0.40577596,0.597832441329956,False
+880,is it possible to give a second card for this account to my daughter?,oos,getting_spare_card,0.82753086,0.597832441329956,True
+881,my daughter needs a card. can i give her one of mine that's linked to my account?,oos,card_linking,0.47513837,0.597832441329956,False
+882,"my child needs a card, how can i add them to the account i currently have?",oos,card_linking,0.54519224,0.597832441329956,False
+883,"my daughter needs a card, how do i add her?",oos,getting_spare_card,0.615523,0.597832441329956,True
+884,can i top up by cheque?,oos,verify_top_up,0.5676359,0.597832441329956,False
+885,how do i top-up using cash?,oos,wrong_amount_of_cash_received,0.49084127,0.597832441329956,False
+886,can i top up with a cheque?,oos,order_physical_card,0.5352951,0.597832441329956,False
+887,is it possible to top up with cash? if so how do i do it?,oos,supported_cards_and_currencies,0.5384568,0.597832441329956,False
+888,can you help me find top up by cash deposit?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.46956575,0.597832441329956,False
+889,is there an option to top up a with cheque?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.47688508,0.597832441329956,False
+890,need to deposit a cheque into my account,oos,balance_not_updated_after_cheque_or_cash_deposit,0.6405262,0.597832441329956,True
+891,i'm looking for the cash deposit top up option but can't find it. can you help me?,oos,supported_cards_and_currencies,0.45246017,0.597832441329956,False
+892,how do i top up my account with a cash payment?,oos,supported_cards_and_currencies,0.51153713,0.597832441329956,False
+893,i'd like to use cash to top up. how do i find that option?,oos,supported_cards_and_currencies,0.5578146,0.597832441329956,False
+894,where do i locate topping up with cash.,oos,automatic_top_up,0.4199848,0.597832441329956,False
+895,how do i pay by check?,oos,order_physical_card,0.4893152,0.597832441329956,False
+896,can i add to my account balance with a cheque?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.50554776,0.597832441329956,False
+897,what type of deposits do you accept into my account?,oos,supported_cards_and_currencies,0.5138756,0.597832441329956,False
+898,can i top up using a cheque?,oos,verify_top_up,0.58538485,0.597832441329956,False
+899,can you top-up a card with a cheque?,oos,order_physical_card,0.5613262,0.597832441329956,False
+900,"i need to top up cash, how do i do it?",oos,supported_cards_and_currencies,0.53917205,0.597832441329956,False
+901,i'm looking for the option to top up by cheque.,oos,supported_cards_and_currencies,0.5205229,0.597832441329956,False
+902,what locations can i top up with cash?,oos,supported_cards_and_currencies,0.5316339,0.597832441329956,False
+903,"i want to top up using cash, where can i do that?",oos,supported_cards_and_currencies,0.5661752,0.597832441329956,False
+904,is there a way to do top up with cash deposit,oos,balance_not_updated_after_cheque_or_cash_deposit,0.43801662,0.597832441329956,False
+905,where are the options to top up with a cheque on my account?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.4537304,0.597832441329956,False
+906,can i use cash to top up my account?,oos,supported_cards_and_currencies,0.51811254,0.597832441329956,False
+907,how can i top up with cash?,oos,wrong_amount_of_cash_received,0.49655455,0.597832441329956,False
+908,will you accept a cheque to top up my account?,oos,supported_cards_and_currencies,0.51364845,0.597832441329956,False
+909,how can i top up with this cheque i got?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.529368,0.597832441329956,False
+910,what methods can i use to top up my account?,oos,top_up_failed,0.6383609,0.597832441329956,True
+911,is cash good to top up with?,oos,supported_cards_and_currencies,0.5031609,0.597832441329956,False
+912,how come i can't find anywhere to load using cash,oos,declined_cash_withdrawal,0.6433231,0.597832441329956,True
+913,what can i pay with? does cash work?,oos,order_physical_card,0.4241923,0.597832441329956,False
+914,how do i deposit cash into my account?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.5436903,0.597832441329956,False
+915,why can't i top up with a cheque?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.4645157,0.597832441329956,False
+916,can i send a cheque to do my top ups?,oos,order_physical_card,0.60569406,0.597832441329956,True
+917,can i top up my account with a cheque?,oos,balance_not_updated_after_cheque_or_cash_deposit,0.5741119,0.597832441329956,False
+918,i want to do a cash top-up,oos,supported_cards_and_currencies,0.5032139,0.597832441329956,False
+919,"i have a cheque here, can i use it to top off my account?",oos,balance_not_updated_after_cheque_or_cash_deposit,0.5333774,0.597832441329956,False
+920,i need a physical card.,oos,order_physical_card,0.9390714,0.597832441329956,True
+921,what are the fees for a physical card?,oos,order_physical_card,0.8260686,0.597832441329956,True
+922,how do i get an actual card?,oos,order_physical_card,0.9241549,0.597832441329956,True
+923,can i get a real card?,oos,order_physical_card,0.8864816,0.597832441329956,True
+924,why is my disposable virtual card being denied?,oos,disposable_card_limits,0.6484966,0.597832441329956,True
+925,my disposable virtual card doesn't seem to work,oos,top_up_failed,0.6724558,0.597832441329956,True
+926,my disposable virtual card is broken.,oos,top_up_failed,0.58048856,0.597832441329956,False
+927,my non-physical card will not work,oos,order_physical_card,0.55863094,0.597832441329956,False
+928,why did the disposable virtual card which i used to pay a gym subscription get denied?,oos,disposable_card_limits,0.59208393,0.597832441329956,False
+929,why is my virtual card is being declined?,oos,declined_card_payment,0.63952607,0.597832441329956,True
+930,are there restrictions for my disposable card since it does not seem to be working?,oos,disposable_card_limits,0.8557826,0.597832441329956,True
+931,i cannot get my virtual card to work.,oos,wrong_exchange_rate_for_cash_withdrawal,0.3341223,0.597832441329956,False
+932,i was at the store earlier and my virtual card didn't work. what's the solution for this problem?,oos,wrong_exchange_rate_for_cash_withdrawal,0.31902862,0.597832441329956,False
+933,my disposable virtual card will not work,oos,disposable_card_limits,0.68874073,0.597832441329956,True
+934,i cannot use my disposable virtual card.,oos,disposable_card_limits,0.681914,0.597832441329956,True
+935,can i make multiple online transactions with my virtual card?,oos,transaction_charged_twice,0.39342037,0.597832441329956,False
+936,why was my virtual card declined when attempting to setup automatic billing?,oos,activate_my_card,0.31373626,0.597832441329956,False
+937,why doesn't my disposable virtual card work?,oos,disposable_card_limits,0.6928995,0.597832441329956,True
+938,why can't i use my virtual card for subscription services?,oos,activate_my_card,0.33428574,0.597832441329956,False
+939,why isn't my virtual card working?,oos,wrong_exchange_rate_for_cash_withdrawal,0.36964142,0.597832441329956,False
+940,i cannot make transactions with my virtual card.,oos,declined_cash_withdrawal,0.41488802,0.597832441329956,False
+941,"for some reason, the virtual card won't work for me.",oos,wrong_exchange_rate_for_cash_withdrawal,0.36622816,0.597832441329956,False
+942,my disposable virtual card has been rejected by the merchant earlier today. what should i do?,oos,top_up_failed,0.539231,0.597832441329956,False
+943,how can i fix a problem where my virtual card is rejected?,oos,top_up_failed,0.415474,0.597832441329956,False
+944,my virtual card isn't working. what do i do?,oos,wrong_exchange_rate_for_cash_withdrawal,0.3777669,0.597832441329956,False
+945,what do i do if my virtual card won't work.,oos,wrong_exchange_rate_for_cash_withdrawal,0.38136882,0.597832441329956,False
+946,is there a trick to get the disposable virtual card to work?,oos,disposable_card_limits,0.8106765,0.597832441329956,True
+947,why can't i get my virtual card to work?,oos,wrong_exchange_rate_for_cash_withdrawal,0.3344335,0.597832441329956,False
+948,my card is just not working at this time.,oos,declined_card_payment,0.6281121,0.597832441329956,True
+949,my disposable card seems not to be working am i doing something wrong?,oos,disposable_card_limits,0.6989902,0.597832441329956,True
+950,my payments from my virtual card keep getting rejected.,oos,declined_card_payment,0.6151966,0.597832441329956,True
+951,my disposable virtual card is not working when i try to use it at a point of sale transaction. what do i do now?,oos,top_up_failed,0.5990458,0.597832441329956,True
+952,my transaction was just declined when i was using my disposable virtual card. what can i do?,oos,top_up_failed,0.49783278,0.597832441329956,False
+953,my disposable virtual card is not working,oos,disposable_card_limits,0.66349745,0.597832441329956,True
+954,how do i get my disposable virtual card to work?,oos,disposable_card_limits,0.8045219,0.597832441329956,True
+955,how come my disposable virtual card used to pay for a gym subscription got rejected?,oos,disposable_card_limits,0.64681906,0.597832441329956,True
+956,payments from my disposable virtual card don't work,oos,top_up_failed,0.6249697,0.597832441329956,True
+957,"my disposable virtual card was rejected by the merchant, please help?",oos,top_up_failed,0.62483066,0.597832441329956,True
+958,my virtual card won't work.,oos,wrong_exchange_rate_for_cash_withdrawal,0.38536114,0.597832441329956,False
+959,tell me why my virtual disposable card won't work.,oos,top_up_failed,0.66884303,0.597832441329956,True
+960,how do you determine your exchange rates because one of yours was off when i got cash,oos,wrong_exchange_rate_for_cash_withdrawal,0.9047195,0.597832441329956,True
+961,i used the atm machine to get money out for holiday shopping and saw the outrageous charges. why is that? i would not have used the atm if i had known!,oos,cash_withdrawal_charge,0.7084072,0.597832441329956,True
+962,the cash withdrawal exchange rate is not correct.,oos,wrong_exchange_rate_for_cash_withdrawal,0.9295338,0.597832441329956,True
+963,"is there a local atm that will provide british pounds, i have no money for my homeward journey and do not feel comfortable waiting until  i arrive in britain. will a withdrawal involve extra charges?",oos,wrong_exchange_rate_for_cash_withdrawal,0.4850796,0.597832441329956,False
+964,can i get a description of how to use a disposable virtual card,oos,disposable_card_limits,0.8348869,0.597832441329956,True
+965,can i create a disposable virtual card?,oos,disposable_card_limits,0.8534718,0.597832441329956,True
+966,what can you tell me about getting a virtual disposable card?,oos,disposable_card_limits,0.843917,0.597832441329956,True
+967,i would like to order a disposable virtual card. how can i do this?,oos,disposable_card_limits,0.79123074,0.597832441329956,True
+968,how do vr cards work,oos,order_physical_card,0.38809723,0.597832441329956,False
+969,what is a disposable virtual card?,oos,disposable_card_limits,0.82199264,0.597832441329956,True
+970,i would like a temporary virtual card,oos,card_linking,0.3254141,0.597832441329956,False
+971,how do the disposable cards work?,oos,disposable_card_limits,0.91517305,0.597832441329956,True
+972,how do i use a disposable virtual card?,oos,disposable_card_limits,0.83421975,0.597832441329956,True
+973,where's the best place to get a disposable virtual card?,oos,disposable_card_limits,0.79694915,0.597832441329956,True
+974,can you explain the disposable cards to me?,oos,disposable_card_limits,0.907609,0.597832441329956,True
+975,"is there anyway, i can get a disposable virtual card?",oos,disposable_card_limits,0.8079635,0.597832441329956,True
+976,i just purchased a disposable virtual card. am i able to use it for online purchases immediately?,oos,disposable_card_limits,0.6878003,0.597832441329956,True
+977,how secure is a disposable virtual card,oos,disposable_card_limits,0.79297185,0.597832441329956,True
+978,what do i do to get a disposable virtual card?,oos,disposable_card_limits,0.8095516,0.597832441329956,True
+979,i want to get a disposable virtual card.,oos,disposable_card_limits,0.83692145,0.597832441329956,True
+980,can you explain disposable cards?,oos,disposable_card_limits,0.9091722,0.597832441329956,True
+981,how do i get a virtual card for one time use,oos,visa_or_mastercard,0.33383244,0.597832441329956,False
+982,may i get a disposable virtual card as well?,oos,disposable_card_limits,0.8271436,0.597832441329956,True
+983,can i get a single use virtual card,oos,getting_spare_card,0.55225825,0.597832441329956,False
+984,i would like to create a disposable virtual card. how do i go about doing that?,oos,disposable_card_limits,0.8271656,0.597832441329956,True
+985,"i have a disposable virtual card here, so would you tell me what to do with it?",oos,disposable_card_limits,0.80298114,0.597832441329956,True
+986,how does a virtual card work,oos,visa_or_mastercard,0.34474808,0.597832441329956,False
+987,what is the process of obtaining a disposable virtual card,oos,disposable_card_limits,0.8177379,0.597832441329956,True
+988,what does a disposable virtual card do?,oos,disposable_card_limits,0.81256443,0.597832441329956,True
+989,when can i order a disposable virtual card?,oos,disposable_card_limits,0.8218913,0.597832441329956,True
+990,is it possible to also get a disposable virtual card?,oos,disposable_card_limits,0.8214869,0.597832441329956,True
+991,how do i obtain a disposable virtual card?,oos,disposable_card_limits,0.8252733,0.597832441329956,True
+992,how would you use a disposable card?,oos,disposable_card_limits,0.91089886,0.597832441329956,True
+993,"i need a disposable virtual card, how do i get one?",oos,disposable_card_limits,0.795721,0.597832441329956,True
+994,how do disposable cards work?,oos,disposable_card_limits,0.91745126,0.597832441329956,True
+995,is there a disposable virtual card i can order?,oos,disposable_card_limits,0.7903776,0.597832441329956,True
+996,where can i get a disposable virtual card?,oos,disposable_card_limits,0.80207515,0.597832441329956,True
+997,will i be able to get a disposable virtual card as well?,oos,disposable_card_limits,0.8293334,0.597832441329956,True
+998,hello! i need to order a disposable virtual card. where can i do that at?,oos,disposable_card_limits,0.75556797,0.597832441329956,True
+999,where do i request a disposable virtual card?,oos,disposable_card_limits,0.808411,0.597832441329956,True
+1000,"i would like to exchange currencies, but is there an extra charge to do so?",oos,exchange_charge,0.9168489,0.597832441329956,True
+1001,does it cost anything for exchanges?,oos,exchange_charge,0.8503128,0.597832441329956,True
+1002,can i exchange money from abroad without additional costs?,oos,exchange_charge,0.7931137,0.597832441329956,True
+1003,does it cost to exchange currencies?,oos,exchange_charge,0.9440527,0.597832441329956,True
+1004,is there a fee for using a european bank card to top up?,oos,supported_cards_and_currencies,0.5387802,0.597832441329956,False
+1005,are there any fees for adding money with an international card?,oos,activate_my_card,0.5155071,0.597832441329956,False
+1006,i was charged when i used a us issued card. why and what cards are free to use to add money,oos,supported_cards_and_currencies,0.51640594,0.597832441329956,False
+1007,any hidden fees associated with the international card if money is added?,oos,exchange_charge,0.5716684,0.597832441329956,False
+1008,will i get charged for topping off my card?,oos,activate_my_card,0.51816225,0.597832441329956,False
+1009,are there charges for topping up us cards?,oos,getting_spare_card,0.6273016,0.597832441329956,True
+1010,are there fees for top ups?,oos,transfer_fee_charged,0.4051388,0.597832441329956,False
+1011,what are the charges for us cards with top up.,oos,supported_cards_and_currencies,0.5703059,0.597832441329956,False
+1012,is there an additional charge for topping up using a european card?,oos,supported_cards_and_currencies,0.46795797,0.597832441329956,False
+1013,in exchange for top ups will you take fees?,oos,transfer_fee_charged,0.47077024,0.597832441329956,False
+1014,i just topped off my card will i be charged for it?,oos,pending_top_up,0.50184023,0.597832441329956,False
+1015,how much does it cost to top up by card?,oos,getting_spare_card,0.57428795,0.597832441329956,False
+1016,are there any fees if i use a european bank card for a top up?,oos,supported_cards_and_currencies,0.56331354,0.597832441329956,False
+1017,what are the top-up fees?,oos,transfer_fee_charged,0.45683983,0.597832441329956,False
+1018,how much is the charge to top up my card?,oos,activate_my_card,0.5341097,0.597832441329956,False
+1019,how much can i expect to pay to top up a us card?,oos,supported_cards_and_currencies,0.6727,0.597832441329956,True
+1020,what fee is included if i top up by card?,oos,disposable_card_limits,0.5489595,0.597832441329956,False
+1021,"if i use a european bank card for top up, do i get charged?",oos,supported_cards_and_currencies,0.54011834,0.597832441329956,False
+1022,will there be any extra fees for european bank card for top up?,oos,supported_cards_and_currencies,0.5603584,0.597832441329956,False
+1023,will i be charged if i use european bank card for top up?,oos,supported_cards_and_currencies,0.5822356,0.597832441329956,False
+1024,i want to use a european bank card for a top up. must i pay?,oos,supported_cards_and_currencies,0.7908572,0.597832441329956,True
+1025,will i be charged for topping up by card?,oos,disposable_card_limits,0.56086826,0.597832441329956,False
+1026,is there a fee for topping up,oos,extra_charge_on_statement,0.45290273,0.597832441329956,False
+1027,what do you charge for top ups?,oos,order_physical_card,0.41978216,0.597832441329956,False
+1028,will it cost anything to top up a us card?,oos,supported_cards_and_currencies,0.71297634,0.597832441329956,True
+1029,does topping up my card have a fee?,oos,card_payment_fee_charged,0.5826224,0.597832441329956,False
+1030,are there fees for adding money using an international card,oos,activate_my_card,0.48769236,0.597832441329956,False
+1031,"when using a us card, what is the cost for a top up/off?",oos,supported_cards_and_currencies,0.58768874,0.597832441329956,False
+1032,"i need to use a european card for a top up, what will the charge be?",oos,supported_cards_and_currencies,0.61517763,0.597832441329956,True
+1033,is it okay to use a bank card to top up,oos,supported_cards_and_currencies,0.6761436,0.597832441329956,True
+1034,any fee for topping up?,oos,pending_top_up,0.4461316,0.597832441329956,False
+1035,are there any fees for top ups?,oos,transfer_fee_charged,0.40053865,0.597832441329956,False
+1036,what are the fees of using an international card to add money?,oos,activate_my_card,0.5366938,0.597832441329956,False
+1037,is there a charge or discount if i use a european bank in a top up?,oos,supported_cards_and_currencies,0.5332955,0.597832441329956,False
+1038,is their a fee for top ups?,oos,pending_top_up,0.38539764,0.597832441329956,False
+1039,can i top up using an international card,oos,supported_cards_and_currencies,0.80315846,0.597832441329956,True
+1040,how do i top up with apple pay?,oos,apple_pay_or_google_pay,0.9144239,0.597832441329956,True
+1041,why isn't my top up working using my saved american express in applepay?,oos,apple_pay_or_google_pay,0.6476129,0.597832441329956,True
+1042,how do i use the top up app with my apple watch?,oos,apple_pay_or_google_pay,0.65915704,0.597832441329956,True
+1043,"google pay and top up, i want it, can i get it?",oos,apple_pay_or_google_pay,0.917501,0.597832441329956,True
+1044,what can i use to verify my identify?,oos,why_verify_identity,0.8788886,0.597832441329956,True
+1045,what do you need to verify my identity?,oos,why_verify_identity,0.9661507,0.597832441329956,True
+1046,"i need to verify my identity, but how do i do that?",oos,why_verify_identity,0.9566833,0.597832441329956,True
+1047,how can i verify my indentity?,oos,verify_top_up,0.62973225,0.597832441329956,True
+1048,what is needed to prove my identity?,oos,why_verify_identity,0.9021631,0.597832441329956,True
+1049,what do you need for my identity check?,oos,why_verify_identity,0.94578725,0.597832441329956,True
+1050,how do you verify an identity?,oos,why_verify_identity,0.9453094,0.597832441329956,True
+1051,is there a specific type you need for identity verification?,oos,why_verify_identity,0.9220103,0.597832441329956,True
+1052,i got a message that i need to verify my identity; what do i do?,oos,why_verify_identity,0.94473904,0.597832441329956,True
+1053,are there any documents needed for the identity check?,oos,why_verify_identity,0.9356104,0.597832441329956,True
+1054,what are the steps i need to take to verify my identity?,oos,why_verify_identity,0.9567476,0.597832441329956,True
+1055,what do i need to verify my identity,oos,why_verify_identity,0.96358836,0.597832441329956,True
+1056,i need to verify my identity,oos,why_verify_identity,0.96099603,0.597832441329956,True
+1057,i need some help with identity verification.,oos,why_verify_identity,0.92317843,0.597832441329956,True
+1058,what's the process for id verification?,oos,why_verify_identity,0.88714755,0.597832441329956,True
+1059,i would like to know how i can verify my identity.,oos,why_verify_identity,0.94878066,0.597832441329956,True
+1060,what kind of documents do i need for the identity check?,oos,why_verify_identity,0.91597533,0.597832441329956,True
+1061,let me know the steps for the identity checks,oos,why_verify_identity,0.9533501,0.597832441329956,True
+1062,what should i do to verify my identity?,oos,why_verify_identity,0.9607767,0.597832441329956,True
+1063,what are the steps to verify my identity?,oos,why_verify_identity,0.9557897,0.597832441329956,True
+1064,how does my identity get verified?,oos,why_verify_identity,0.94575214,0.597832441329956,True
+1065,what things do i need to verify my identity?,oos,why_verify_identity,0.9635352,0.597832441329956,True
+1066,what steps do i take to verify my identity?,oos,why_verify_identity,0.9601998,0.597832441329956,True
+1067,can i verify my identity online?,oos,why_verify_identity,0.9427905,0.597832441329956,True
+1068,do the details of my profile have to match my documents,oos,why_verify_identity,0.7436715,0.597832441329956,True
+1069,where do i verify my identity?,oos,why_verify_identity,0.9664835,0.597832441329956,True
+1070,"when getting my id checked, what are the steps involved?",oos,why_verify_identity,0.8226985,0.597832441329956,True
+1071,do i need anything for the identity check?,oos,why_verify_identity,0.95176834,0.597832441329956,True
+1072,which kind of documentation do i need for identity check?,oos,why_verify_identity,0.93612504,0.597832441329956,True
+1073,how do i go forth on verifying my identity?,oos,why_verify_identity,0.9554728,0.597832441329956,True
+1074,what can i do to verify my identity?,oos,why_verify_identity,0.95899576,0.597832441329956,True
+1075,what do you need so i can verify my identity?,oos,why_verify_identity,0.96305186,0.597832441329956,True
+1076,what do i need to show who i am?,oos,why_verify_identity,0.7988579,0.597832441329956,True
+1077,do i need any kind of documentation for the identity check?,oos,why_verify_identity,0.9374192,0.597832441329956,True
+1078,what will i need for identity verification?,oos,why_verify_identity,0.9277388,0.597832441329956,True
+1079,is there any way to verify who i am?,oos,why_verify_identity,0.8993343,0.597832441329956,True

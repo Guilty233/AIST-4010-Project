@@ -1,0 +1,10 @@
+{
+  "banking77_oos__finetuned": {
+    "confidence": 0.3552061915397644,
+    "centroid_similarity": 0.5959463119506836
+  },
+  "banking77_oos__finetuned_autoencoder": {
+    "confidence": 0.34937265515327454,
+    "centroid_similarity": 0.6017929315567017
+  }
+}
